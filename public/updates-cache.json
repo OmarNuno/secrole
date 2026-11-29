@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-11-28T14:39:20.715Z",
-  "fetchedAt": "2026-11-28T14:39:20.715Z",
+  "lastUpdated": "2026-11-29T14:40:02.847Z",
+  "fetchedAt": "2026-11-29T14:40:02.847Z",
   "updates": [
     {
       "id": "ad-certificate-services-security-bypass",
-      "title": "CVE-2026-105590 Active Directory Certificate Services Security Feature Bypass",
-      "summary": "A security feature bypass vulnerability in Windows Active Directory Certificate Services allows authorized attackers to bypass validation controls over the network. Organizations running AD CS should apply patches immediately to prevent certificate-based authentication attacks.",
+      "title": "CVE-2026-105590: Active Directory Certificate Services Security Feature Bypass",
+      "summary": "A vulnerability in Windows Active Directory Certificate Services allows authorized attackers to bypass security features over the network through improper certificate validation. AD admins should apply patches to prevent certificate-based authentication bypass attacks.",
       "category": "Security Advisory",
       "source": "MSRC Security Update Guide",
       "date": "November 2026",
@@ -13,19 +13,9 @@
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105590"
     },
     {
-      "id": "windows-ntlm-spoofing-vulnerability",
-      "title": "CVE-2026-121680 Windows NTLM Spoofing Vulnerability",
-      "summary": "A spoofing vulnerability in Windows NTLM authentication protocol has been updated to include Microsoft Office as affected software. Organizations using NTLM for authentication or Office integration should update affected systems to prevent identity spoofing attacks.",
-      "category": "Security Advisory",
-      "source": "MSRC Security Update Guide",
-      "date": "November 2026",
-      "importance": "high",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121680"
-    },
-    {
-      "id": "ad-elevation-privilege-vulnerability",
-      "title": "CVE-2026-118148 Active Directory Domain Services Elevation of Privilege Vulnerability",
-      "summary": "A privilege escalation vulnerability in Active Directory Domain Services has had its CVSS score updated and FAQ clarifications released. Administrators should review the updated advisory and prioritize patching to prevent unauthorized privilege escalation in their AD environments.",
+      "id": "ad-ds-elevation-privilege",
+      "title": "CVE-2026-118148: Active Directory Domain Services Elevation of Privilege Vulnerability",
+      "summary": "This Active Directory Domain Services vulnerability can allow attackers to escalate privileges within the directory environment. Identity administrators should prioritize patching this issue to maintain security of the core directory infrastructure.",
       "category": "Security Advisory",
       "source": "MSRC Security Update Guide",
       "date": "November 2026",
@@ -33,9 +23,9 @@
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118148"
     },
     {
-      "id": "windows-kerberos-dos-vulnerability",
-      "title": "CVE-2026-96082 Windows Kerberos Denial of Service Vulnerability",
-      "summary": "An acknowledgement update was issued for a Kerberos denial-of-service vulnerability affecting Windows authentication systems. Organizations relying on Kerberos for domain authentication should ensure patches are applied to maintain service availability.",
+      "id": "windows-kerberos-dos",
+      "title": "CVE-2026-96082: Windows Kerberos Denial of Service Vulnerability",
+      "summary": "A denial-of-service vulnerability in Windows Kerberos could disrupt authentication services in Microsoft Entra ID-integrated environments. Admins should patch affected systems to prevent interruptions to identity services.",
       "category": "Security Advisory",
       "source": "MSRC Security Update Guide",
       "date": "November 2026",
@@ -43,19 +33,19 @@
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96082"
     },
     {
-      "id": "purview-auto-labeling-legacy-office-files",
-      "title": "Microsoft Purview: Auto-Labeling Support for Legacy Office Files",
-      "summary": "Microsoft Purview server-side auto-labeling now extends to legacy Office formats (.doc, .xls, .ppt), enabling organizations to automatically classify older file formats in SharePoint and OneDrive without manual intervention. This closes labeling gaps for organizations with mixed document repositories.",
-      "category": "Feature Update",
-      "source": "Microsoft 365 Roadmap",
+      "id": "windows-ntlm-spoofing",
+      "title": "CVE-2026-121680: Windows NTLM Spoofing Vulnerability",
+      "summary": "An NTLM spoofing vulnerability affects authentication in Windows environments and Microsoft Office software, potentially allowing attackers to forge authentication tokens. Organizations relying on NTLM for identity verification should apply available patches.",
+      "category": "Security Advisory",
+      "source": "MSRC Security Update Guide",
       "date": "November 2026",
-      "importance": "medium",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=574363"
+      "importance": "high",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121680"
     },
     {
-      "id": "purview-default-sharepoint-library-labels",
-      "title": "Microsoft Purview: Apply Default SharePoint Library Labels to Data at Rest",
-      "summary": "Organizations can now automatically apply default sensitivity labels to existing SharePoint files matching their library's configured label, without relying on user action. This feature helps enforce consistent data protection across SharePoint repositories and closes manual labeling gaps.",
+      "id": "auto-label-sharepoint-library-default",
+      "title": "Microsoft Purview: Auto-label SharePoint Library Files with Default Sensitivity Labels",
+      "summary": "Microsoft is enabling automatic labeling of existing SharePoint files to match their document library's default sensitivity label, reducing manual labeling burden and ensuring consistent data protection at rest. This feature helps organizations achieve security compliance without relying on user action.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "November 2026",
@@ -63,9 +53,19 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575283"
     },
     {
-      "id": "purview-auto-labeling-coverage-report",
+      "id": "auto-label-legacy-office-files",
+      "title": "Microsoft Purview: Server-Side Auto-Labeling for Legacy Office File Formats",
+      "summary": "Microsoft Purview's auto-labeling now supports legacy Office formats (.doc, .xls, .ppt) in SharePoint and OneDrive, enabling sensitivity labels to be applied automatically to older file types. This extends compliance automation to organizations with legacy document repositories.",
+      "category": "Feature Update",
+      "source": "Microsoft 365 Roadmap",
+      "date": "November 2026",
+      "importance": "medium",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=574363"
+    },
+    {
+      "id": "auto-label-per-policy-coverage-report",
       "title": "Microsoft Purview: Auto-Labeling Per-Policy Coverage Report",
-      "summary": "Administrators can now view detailed coverage reports for each auto-labeling policy, showing which files have been labeled, remain unlabeled, and how enforcement compares to simulation snapshots. This provides transparency into policy effectiveness and helps identify enforcement gaps.",
+      "summary": "Admins can now view per-policy coverage reports showing which files have been labeled during enforcement and how they correlate to simulation runs, providing visibility into labeling progress and gaps. This helps compliance teams track the effectiveness of their auto-labeling policies and identify unprocessed files.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "November 2026",
@@ -73,9 +73,9 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=572677"
     },
     {
-      "id": "purview-dlp-policy-sync-sla-reduction",
-      "title": "Microsoft Purview: DLP Policy Sync Status SLA Reduction to 30 Minutes",
-      "summary": "Endpoint DLP policy sync status visibility in the Purview portal is being accelerated from 2 hours to 30 minutes, allowing administrators to monitor deployment progress more quickly. Faster feedback helps admins confirm policies are reaching endpoints and troubleshoot deployment issues sooner.",
+      "id": "dlp-policy-sync-status-sla",
+      "title": "Microsoft Purview: Reduce DLP Policy Sync Status SLA to 30 Minutes",
+      "summary": "Microsoft is cutting the Endpoint DLP policy sync status visibility from 2 hours down to 30 minutes in the Purview portal, allowing admins to verify policy deployment much faster. This improvement reduces the time window during which policy changes may be inconsistently applied across endpoints.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "November 2026",
@@ -83,9 +83,9 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=558682"
     },
     {
-      "id": "purview-communication-compliance-alert-improvements",
-      "title": "Microsoft Purview: Communication Compliance Alert Customization",
-      "summary": "Communication Compliance now allows administrators to customize alert frequency per policy and adjust email alert recipients during policy creation. This enhanced control helps compliance teams tailor notifications to their specific workflows and reduce alert fatigue.",
+      "id": "communication-compliance-alert-customization",
+      "title": "Microsoft Purview Communication Compliance: Alert Customization",
+      "summary": "Communication Compliance is adding granular alert customization, allowing admins to set per-policy alert frequency and control email recipients and frequency during policy creation. This enables organizations to tailor compliance monitoring intensity to different business units or risk profiles.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "November 2026",
@@ -93,19 +93,9 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=529852"
     },
     {
-      "id": "purview-archive-mailbox-expansion-beyond-1-5-tb",
-      "title": "Microsoft Purview: Archive Mailbox Expansion Beyond 1.5 TB Limit",
-      "summary": "Auto-expanding archive mailboxes can now grow beyond the previous 1.5 TB limit, ensuring uninterrupted retention and compliance for large-scale data retention scenarios. This capability is available to customers with eligible E5 licenses and eliminates concerns about mailbox capacity constraints.",
-      "category": "Feature Update",
-      "source": "Microsoft 365 Roadmap",
-      "date": "November 2026",
-      "importance": "medium",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=573702"
-    },
-    {
-      "id": "purview-version-trimming-retention-policies",
-      "title": "Microsoft Purview: Enable Version Trimming Under Retention Policies in OneDrive and SharePoint",
-      "summary": "Administrators with appropriate Purview RBAC permissions can now trim file-version bloat in OneDrive and SharePoint while retention policies remain active, reclaiming storage without breaking compliance holds. This policy-scoped setting balances storage efficiency with regulatory obligations.",
+      "id": "version-trimming-retention-policies",
+      "title": "Microsoft Purview: Enable Version Trimming for Retention-Protected Content in OneDrive and SharePoint",
+      "summary": "Compliance admins will be able to enable automatic trimming of retained file versions in SharePoint and OneDrive without breaking retention or legal-hold compliance, helping large enterprises reclaim storage consumed by version bloat. This policy-scoped setting allows version cleanup even when retention policies are active.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "November 2026",
@@ -113,9 +103,9 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575284"
     },
     {
-      "id": "purview-dlp-network-security-entra-gsa",
-      "title": "Microsoft Purview: DLP Network Security Integration with Entra GSA Internet Access",
-      "summary": "Data Loss Prevention network policies can now be scoped to apply to all websites or exclude specific cloud apps through Entra Global Secure Access integration, extending protection beyond the Defender Cloud App Catalog. This enables organizations to protect unsanctioned or emerging SaaS applications.",
+      "id": "dlp-network-data-security-esa-integration",
+      "title": "Microsoft Purview DLP: Network Data Security with Entra GSA Internet Access Integration",
+      "summary": "Admins can now scope network data security DLP policies integrated with Entra Global Secure Access to apply to all websites or exclude specific cloud apps, extending DLP protection beyond the Defender Cloud App Catalog. This enables data protection for unmanaged and emerging cloud services.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "November 2026",
@@ -123,9 +113,9 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575285"
     },
     {
-      "id": "purview-delete-inactive-user-containers",
-      "title": "Microsoft Purview: Automated Deletion of Inactive OneDrives and Mailboxes for Departed Employees",
-      "summary": "Administrators can now automate the deletion of content and containers for departed users at scale, ensuring regulatory compliance without manual intervention. This feature helps organizations maintain clean tenant environments and meet data residency requirements.",
+      "id": "auto-delete-departed-user-containers",
+      "title": "Microsoft Purview: Auto-Delete Inactive OneDrives and Mailboxes for Departed Employees",
+      "summary": "Microsoft Purview will enable bulk automated deletion of both content and containers for departed users, allowing organizations to maintain compliance without manual cleanup effort. This feature helps reduce security risks and storage overhead associated with orphaned user accounts.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "November 2026",
@@ -133,9 +123,9 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=569721"
     },
     {
-      "id": "purview-graph-api-archive-mailboxes",
-      "title": "Microsoft Purview: Graph API Support for Archive Mailboxes",
-      "summary": "Archive mailboxes (main and auxiliary) are now accessible through Microsoft Graph API, providing a unified view across multiple physical mailboxes. This addresses the deprecation of EWS Graph APIs by October 2026 and simplifies archive management for large organizations.",
+      "id": "archive-mailbox-graph-api-support",
+      "title": "Microsoft Purview Data Lifecycle Management: Graph API Support for Archive Mailboxes",
+      "summary": "Archive mailboxes (main and auxiliary) are now accessible via Microsoft Graph API, providing a unified view of archive data before EWS deprecation in October 2026. This enables admins and developers to manage archive retention at scale through modern API endpoints.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "November 2026",
@@ -143,9 +133,19 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=567313"
     },
     {
-      "id": "purview-endpoint-dlp-ftp-sftp-monitoring",
-      "title": "Microsoft Purview: Endpoint DLP Monitoring for FTP and SFTP Transfers",
-      "summary": "Endpoint Data Loss Prevention now generally supports monitoring sensitive data transfers over FTP and SFTP protocols with configurable restrictive actions. Organizations can now extend data protection policies to file transfer methods commonly used in legacy systems and compliance workflows.",
+      "id": "auto-expand-archive-mailbox-beyond-1-5tb",
+      "title": "Microsoft Purview: Auto-Expanding Archive Mailboxes Beyond 1.5 TB Limit",
+      "summary": "Archive mailboxes can now automatically expand beyond the previous 1.5 TB limit for E5-licensed tenants, ensuring uninterrupted retention and scalable archive growth without operational disruption. This prevents mailbox inoperability that previously occurred when storage thresholds were exceeded.",
+      "category": "Feature Update",
+      "source": "Microsoft 365 Roadmap",
+      "date": "November 2026",
+      "importance": "medium",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=573702"
+    },
+    {
+      "id": "endpoint-dlp-ftp-sftp-monitoring",
+      "title": "Microsoft Purview Endpoint DLP: FTP and SFTP Transfer Monitoring",
+      "summary": "Endpoint DLP now monitors sensitive data transferred over FTP and SFTP protocols, allowing organizations to apply restrictive actions to file transfer activities outside traditional cloud channels. This extends data loss prevention coverage to legacy transfer methods commonly used in regulated industries.",
       "category": "Feature Update",
       "source": "Microsoft Purview What's New",
       "date": "October 2026",
