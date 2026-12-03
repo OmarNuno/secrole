@@ -1,21 +1,11 @@
 {
-  "lastUpdated": "2026-12-02T00:35:06.185Z",
-  "fetchedAt": "2026-12-02T00:35:06.185Z",
+  "lastUpdated": "2026-12-03T05:46:44.893Z",
+  "fetchedAt": "2026-12-03T05:46:44.893Z",
   "updates": [
     {
-      "id": "ad-certificate-services-security-bypass",
-      "title": "CVE-2026-105590: Active Directory Certificate Services Security Feature Bypass",
-      "summary": "A certificate validation flaw in Windows Active Directory Certificate Services allows authorized attackers to bypass security features over the network. Identity administrators should prioritize patching this vulnerability to maintain certificate-based authentication integrity in Entra ID hybrid environments.",
-      "category": "Security Advisory",
-      "source": "MSRC Security Update Guide",
-      "date": "November 2026",
-      "importance": "high",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105590"
-    },
-    {
-      "id": "ad-ds-elevation-privilege",
+      "id": "ad-ds-elevation-of-privilege-cve-2026-118148",
       "title": "CVE-2026-118148: Active Directory Domain Services Elevation of Privilege Vulnerability",
-      "summary": "An elevation of privilege vulnerability in Active Directory Domain Services was identified and patched with updated CVSS scoring. This impacts identity infrastructure security and requires immediate attention from administrators managing on-premises AD or hybrid Entra ID environments.",
+      "summary": "An elevation of privilege vulnerability in Active Directory Domain Services was identified and patched. Admins managing on-premises AD environments should review and apply this security update to prevent unauthorized privilege escalation on domain controllers.",
       "category": "Security Advisory",
       "source": "MSRC Security Update Guide",
       "date": "November 2026",
@@ -23,9 +13,29 @@
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118148"
     },
     {
-      "id": "windows-ntlm-spoofing",
+      "id": "windows-adcs-certificate-validation-bypass-cve-2026-105590",
+      "title": "CVE-2026-105590: Windows Active Directory Certificate Services Security Feature Bypass",
+      "summary": "A certificate validation bypass in AD Certificate Services allows authorized attackers to circumvent security controls remotely. Organizations using ADCS for certificate issuance and authentication should apply this patch to maintain PKI integrity.",
+      "category": "Security Advisory",
+      "source": "MSRC Security Update Guide",
+      "date": "November 2026",
+      "importance": "high",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105590"
+    },
+    {
+      "id": "windows-kerberos-denial-of-service-cve-2026-96082",
+      "title": "CVE-2026-96082: Windows Kerberos Denial of Service Vulnerability",
+      "summary": "A denial of service vulnerability in Windows Kerberos authentication was identified. Admins should apply the security update to prevent potential network-wide authentication disruptions in domain environments.",
+      "category": "Security Advisory",
+      "source": "MSRC Security Update Guide",
+      "date": "November 2026",
+      "importance": "high",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96082"
+    },
+    {
+      "id": "windows-ntlm-spoofing-cve-2026-121680",
       "title": "CVE-2026-121680: Windows NTLM Spoofing Vulnerability",
-      "summary": "A spoofing vulnerability in Windows NTLM authentication was updated to include Microsoft Office in the affected software list, expanding the scope of potential impact. Organizations using NTLM for authentication should apply updates to both Windows and Office to prevent identity spoofing attacks.",
+      "summary": "A spoofing vulnerability in NTLM authentication allows attackers to impersonate legitimate entities over the network. This affects both Windows and Microsoft Office; admins should ensure all supported versions are updated to prevent credential-based attacks.",
       "category": "Security Advisory",
       "source": "MSRC Security Update Guide",
       "date": "November 2026",
@@ -33,19 +43,19 @@
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121680"
     },
     {
-      "id": "windows-kerberos-dos",
-      "title": "CVE-2026-96082: Windows Kerberos Denial of Service Vulnerability",
-      "summary": "A denial of service vulnerability in Windows Kerberos was updated with new acknowledgements. Admins managing Entra ID or hybrid authentication should monitor for patches to prevent disruption of authentication services.",
-      "category": "Security Advisory",
-      "source": "MSRC Security Update Guide",
-      "date": "November 2026",
+      "id": "purview-ediscovery-cmk-encryption-review-sets",
+      "title": "Microsoft Purview: eDiscovery (Premium) – Customer-Managed Keys Encryption for Review Sets",
+      "summary": "eDiscovery Premium will support customer-managed key (CMK) encryption for data stored in review sets, complementing Microsoft's default encryption. This enhancement gives compliance teams greater control over encryption key management and helps meet stringent data residency and regulatory requirements.",
+      "category": "Feature Update",
+      "source": "Microsoft 365 Roadmap",
+      "date": "December 2026",
       "importance": "medium",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96082"
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=117569"
     },
     {
       "id": "purview-unified-classification-management",
       "title": "Microsoft Purview: Unified Classification Management Experience",
-      "summary": "Microsoft is consolidating all classifier types—Sensitive Information Types, Exact Data Match, fingerprint SITs, and trainable classifiers—into a single unified interface for discovery, creation, and management. This streamlines compliance administrator workflows and reduces complexity when designing data classification strategies.",
+      "summary": "Microsoft is consolidating all classifiers—Sensitive Information Types, Exact Data Match, fingerprint SITs, and trainable classifiers—into a single management interface. This streamlines configuration and governance for compliance admins managing multiple classification methods across Purview.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -53,19 +63,19 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570844"
     },
     {
-      "id": "purview-hard-delete-capability",
+      "id": "purview-hard-delete-onedrive-sharepoint",
       "title": "Microsoft Purview: Data Lifecycle Management – Hard Delete for OneDrive and SharePoint",
-      "summary": "Compliance admins will gain the ability to perform hard deletion of content in OneDrive and SharePoint through secure priority cleanup workflows, addressing immediate data removal needs while maintaining audit and legal-hold compliance. This capability addresses the limitation of the current 93-day recycle bin retention and reduces long-term storage costs for regulated organizations.",
+      "summary": "Compliance admins will gain the ability to permanently hard-delete retained content from OneDrive and SharePoint through secure cleanup workflows, addressing data disposal requirements while maintaining legal hold protections. This reduces long-term storage costs and supports stricter compliance retention schedules.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
-      "importance": "high",
+      "importance": "medium",
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=561034"
     },
     {
-      "id": "purview-retention-last-accessed",
-      "title": "Microsoft Purview: Data Lifecycle Management – Retention Based on Last Accessed",
-      "summary": "Retention policies and labels will support triggering based on file last-access timestamps in OneDrive and SharePoint, enabling organizations to auto-delete stale data and optimize storage. This gives compliance officers fine-grained control over data retention aligned with actual usage patterns.",
+      "id": "purview-retention-last-accessed-files",
+      "title": "Microsoft Purview: Data Lifecycle Management – Retention Based on Last Accessed Date",
+      "summary": "Retention policies and labels will support time-based triggers based on when files were last accessed in OneDrive and SharePoint. This enables more granular retention strategies that automatically dispose of stale data, reducing storage footprint while maintaining compliance.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -73,9 +83,19 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=472030"
     },
     {
-      "id": "purview-version-trimming-retention",
-      "title": "Microsoft Purview: Data Lifecycle Management – Enable Version Trimming Under Retention Policies",
-      "summary": "Admins with appropriate Purview RBAC permissions will be able to trim file-version bloat in OneDrive and SharePoint while retention policies remain active, reclaiming storage without breaking compliance promises. This addresses the storage waste caused by version proliferation in large regulated enterprises.",
+      "id": "purview-communication-compliance-retention-policy",
+      "title": "Microsoft Purview: Communication Compliance – Retention Period Control",
+      "summary": "Communication Compliance policies will now allow admins to define how long captured content is retained, providing better data lifecycle management. This enhancement helps organizations balance compliance investigation needs with privacy and storage optimization.",
+      "category": "Feature Update",
+      "source": "Microsoft 365 Roadmap",
+      "date": "December 2026",
+      "importance": "low",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=68688"
+    },
+    {
+      "id": "purview-version-trimming-retention-policies",
+      "title": "Microsoft Purview: Data Lifecycle Management – Version Trimming Under Retention Policies",
+      "summary": "SharePoint and OneDrive admins will be able to enable automatic file-version cleanup even when retention policies are active, reducing storage bloat without compromising compliance holds. This policy-scoped setting helps large enterprises manage version sprawl cost-effectively.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "November 2026",
@@ -83,19 +103,9 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575284"
     },
     {
-      "id": "purview-communication-compliance-retention",
-      "title": "Microsoft Purview: Communication Compliance – Retention Period Management",
-      "summary": "Communication Compliance policies will now allow admins to define custom retention periods for captured policy content, giving organizations control over evidence lifecycle management. This enhances compliance flexibility for regulatory programs like SEC and FINRA oversight.",
-      "category": "Feature Update",
-      "source": "Microsoft 365 Roadmap",
-      "date": "December 2026",
-      "importance": "medium",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=68688"
-    },
-    {
-      "id": "purview-endpoint-dlp-source-context",
+      "id": "purview-endpoint-dlp-source-context-protection",
       "title": "Microsoft Purview: Endpoint Data Loss Prevention – Source Context-Based File Protection",
-      "summary": "Endpoint DLP now supports file protection rules based on the website or application origin, allowing organizations to enforce stricter controls on files downloaded from risky sources. This launched capability enhances data protection at the point of file creation or download.",
+      "summary": "Endpoint DLP now supports file protection rules based on the source of download or creation (website or application). This granular control enables admins to enforce stricter policies on risky download sources and high-risk shadow-IT apps.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "November 2026",
@@ -103,9 +113,9 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=547835"
     },
     {
-      "id": "purview-default-library-labels",
-      "title": "Microsoft Purview: Information Protection – Auto-Label SharePoint Files with Default Library Labels",
-      "summary": "SharePoint files at rest will be automatically labeled to match default sensitivity labels configured on their document library, closing labeling gaps without manual intervention. This secure-by-default approach simplifies compliance enforcement and reduces administrator burden.",
+      "id": "purview-information-protection-default-sharepoint-labels",
+      "title": "Microsoft Purview: Information Protection – Auto-Label SharePoint Files with Library Defaults",
+      "summary": "SharePoint files will be automatically labeled to match the default sensitivity label configured on their document library, closing labeling gaps for data at rest. This secure-by-default approach ensures consistent protection without relying on manual user action.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "November 2026",
@@ -113,9 +123,9 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575283"
     },
     {
-      "id": "purview-dlp-sync-status-sla",
-      "title": "Microsoft Purview: Data Loss Prevention – Policy Sync Status SLA Reduction",
-      "summary": "Endpoint DLP policy sync status visibility in the Purview portal is being accelerated from 2 hours to 30 minutes, enabling faster troubleshooting and verification of policy deployment. This operational improvement reduces the time gap between policy updates and confirmation of enforcement.",
+      "id": "purview-dlp-policy-sync-sla-reduction",
+      "title": "Microsoft Purview: Data Loss Prevention – Faster Policy Sync Status Visibility",
+      "summary": "Endpoint DLP policy sync status will be visible in the Purview portal within 30 minutes, down from the previous 2-hour SLA. This improvement helps admins quickly verify that policies have deployed to endpoints and troubleshoot deployment issues faster.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "November 2026",
@@ -123,14 +133,14 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=558682"
     },
     {
-      "id": "purview-communication-compliance-alert-improvements",
-      "title": "Microsoft Purview: Communication Compliance – Alert Customization Enhancements",
-      "summary": "Communication Compliance policies will offer granular alert customization, including per-policy alert frequency and email recipient controls directly in the policy wizard. This reduces alert fatigue and allows investigation teams to tailor notifications to their workflows.",
+      "id": "purview-data-lifecycle-power-automate-records",
+      "title": "Microsoft Purview: Data Lifecycle Management – Power Automate Integration for Records",
+      "summary": "Compliance teams will be able to trigger Power Automate workflows when records reach the end of their retention period, enabling complex automation like disposition approval or archival processes. This integration reduces manual overhead in records management workflows.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
-      "date": "November 2026",
+      "date": "December 2026",
       "importance": "low",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=529852"
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=558859"
     }
   ]
 }
