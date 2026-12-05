@@ -33,3 +33,11 @@ jobs:
         run: npm run lint:role-drift
       - name: Build production bundle and route entrypoints
         run: npm run build
+      - name: Install isolated browser test tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/secrole-browser" --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+          "$RUNNER_TEMP/secrole-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Smoke test PQC desktop and mobile
+        run: node scripts/pqc-browser-check.mjs
+        env:
+          PLAYWRIGHT_MODULE: ${{ runner.temp }}/secrole-browser/node_modules/playwright/index.mjs
