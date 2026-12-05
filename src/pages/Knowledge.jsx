@@ -176,7 +176,7 @@ export default function Knowledge() {
           <div className="knowledge-breadcrumb"><Link to="/">SecRole</Link><span>/</span><strong>Knowledge</strong></div>
           <div className="knowledge-eyebrow">SecRole knowledge library</div>
           <h1>{page.heading}</h1>
-          <p>Use focused, operational guidance for Microsoft Entra identities, privileged access, Microsoft Purview compliance and data governance, workload authentication, permissions, investigations, troubleshooting, and migration. Start with a complete reference hub or search for the task in front of you.</p>
+          <p>Use focused, operational guidance for Microsoft Entra identities, privileged access, Microsoft Purview compliance and data governance, workload authentication, post-quantum identity readiness, permissions, investigations, troubleshooting, and migration. Start with a complete reference hub or search for the task in front of you.</p>
 
           <form className="knowledge-search" role="search" onSubmit={(event) => event.preventDefault()}>
             <label htmlFor="knowledge-search-input">Search SecRole knowledge</label>
@@ -283,7 +283,7 @@ export default function Knowledge() {
 
         <footer className="knowledge-footer">
           <span>SecRole knowledge library</span>
-          <strong>Last reviewed: October 3, 2026</strong>
+          <strong>Last reviewed: December 4, 2026</strong>
           <p>The library expands as complete, useful references and guides are published. Planned pages remain private until they are ready for administrators to use.</p>
         </footer>
       </div>

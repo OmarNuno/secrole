@@ -6,6 +6,8 @@
  * of discovery files and public guide grids until they are complete.
  */
 export const sitePages = [
+  {"id":"post-quantum","path":"/post-quantum","status":"published","kind":"knowledge-hub","title":"Post-Quantum Identity Readiness","description":"Discover, assess and prepare Active Directory and Microsoft Entra cryptographic dependencies with evidence-based migration guidance.","keywords":["PQC","post-quantum","Kerberos","Entra certificates"],"guideTags":["AD","Entra","Migration"],"knowledgeOrder":4,"knowledgeLabel":"Reference hub","lastModified":"2026-12-04","changeFrequency":"monthly","priority":0.9},
+  {"id":"post-quantum-threat","parentId":"post-quantum","path":"/post-quantum/understanding-the-threat","status":"published","kind":"knowledge-guide","title":"The Quantum Challenge: What Changed and What to Do","description":"Understand quantum threats to RSA and ECC, NIST standards, and actionable identity migration priorities.","keywords":["PQC","RSA","ECC","ML-KEM","quantum"],"guideTags":["Cryptography","Threat model","Standards"],"knowledgeTrack":"understand","knowledgeOrder":11,"knowledgeLabel":"Threat guide","lastModified":"2026-12-04","changeFrequency":"monthly","priority":0.85},
   {
     id: "role-library",
     path: "/",

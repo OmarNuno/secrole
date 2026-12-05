@@ -19,6 +19,7 @@ export default function Nav() {
     { to: "/analyzer", label: "Overlap Analyzer" },
     { to: "/advisor", label: "AI Advisor" },
     { to: "/knowledge", label: "Knowledge", badge: "NEW" },
+    { to: "/post-quantum", label: "Post-Quantum" },
     { to: "/updates", label: "Updates" },
   ];
 
@@ -33,18 +34,19 @@ export default function Nav() {
         || pathname === "/purview-governance"
         || pathname.startsWith("/purview-governance/");
     }
+    if (to === "/post-quantum") return pathname === to || pathname.startsWith(to + "/");
     return pathname === to;
   };
 
   return (
     <>
       <style>{`
-        @media (max-width: 768px) {
+        @media (max-width: 1099px) {
           .nav-desktop { display: none !important; }
           .nav-stats { display: none !important; }
           .nav-hamburger { display: flex !important; }
         }
-        @media (min-width: 769px) {
+        @media (min-width: 1100px) {
           .nav-desktop { display: flex !important; }
           .nav-stats { display: flex !important; }
           .nav-hamburger { display: none !important; }
