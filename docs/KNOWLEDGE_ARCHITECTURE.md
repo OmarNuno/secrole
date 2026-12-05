@@ -353,3 +353,7 @@ Every published knowledge page should include:
 ## Future platform decision
 
 Route-specific static entrypoints provide final metadata in the initial HTML response today, while React renders the complete article and index body. As the knowledge library grows, evaluate full static generation or server rendering so complete content is present before JavaScript executes. Preserve the route registry and URL structure during that migration.
+
+## December 4, 2026 — Post-Quantum Identity Readiness
+
+Tracking: #28; related ShellWePlay issue #31. SecRole owns `/post-quantum` and `/post-quantum/understanding-the-threat`, evidence methodology, checklist and future local dashboard roadmap. ShellWePlay owns exact-pinned scripts and guides. Publish SecRole and verify both live routes before trimming the ShellWePlay hub. Preserve role catalog and existing indexing policy; new published routes use the normal registry/build. No live directory data, automatic merges, or changes to Velotek. Primary NIST, Microsoft, CISA and NSA references reviewed December 4. CI and desktop/mobile runtime validation pending; no live validation claimed.

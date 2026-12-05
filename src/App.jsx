@@ -7,6 +7,7 @@ import OverlapAnalyzer from "./pages/OverlapAnalyzer";
 import AIAdvisor from "./pages/AIAdvisor";
 import Updates from "./pages/Updates";
 import Knowledge from "./pages/Knowledge";
+import PostQuantum, { QuantumChallenge } from "./pages/PostQuantum";
 import "./pages/KnowledgeHubs.css";
 import "./pages/service-principals/KnowledgeGuideBreadcrumbs.css";
 import PurviewGovernance from "./pages/purview-governance/PurviewGovernance";
@@ -42,6 +43,8 @@ export default function App() {
           <Route path="/advisor" element={<AIAdvisor />} />
           <Route path="/updates" element={<Updates />} />
           <Route path="/knowledge" element={<Knowledge />} />
+          <Route path="/post-quantum" element={<PostQuantum />} />
+          <Route path="/post-quantum/understanding-the-threat" element={<QuantumChallenge />} />
           <Route path="/purview-governance" element={<PurviewGovernance />} />
           <Route path="/role-governance" element={<RoleGovernance />} />
           <Route path="/role-governance/privileged-identity-management" element={<PimRoleSettingsGuide />} />
