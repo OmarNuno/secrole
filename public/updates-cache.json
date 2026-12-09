@@ -1,121 +1,51 @@
 {
-  "lastUpdated": "2026-12-08T17:20:03.726Z",
-  "fetchedAt": "2026-12-08T17:20:03.726Z",
+  "lastUpdated": "2026-12-09T19:32:11.198Z",
+  "fetchedAt": "2026-12-09T19:32:11.198Z",
   "updates": [
     {
-      "id": "ad-ds-elevation-of-privilege-cve-2026-118148",
-      "title": "CVE-2026-118148: Active Directory Domain Services Elevation of Privilege Vulnerability",
-      "summary": "An elevation of privilege vulnerability in Active Directory Domain Services was updated with corrected CVSS scoring and FAQ clarifications. Admins managing on-premises AD environments should review this vulnerability and apply available patches to prevent unauthorized privilege escalation.",
-      "category": "Security Advisory",
-      "source": "MSRC Security Update Guide",
-      "date": "November 2026",
-      "importance": "high",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118148"
-    },
-    {
-      "id": "azure-api-management-elevation-of-privilege-cve-2026-139934",
-      "title": "CVE-2026-139934: Azure API Management Elevation of Privilege Vulnerability",
-      "summary": "Incorrect authorization controls in Azure API Management could allow unauthorized attackers to escalate privileges over the network. Organizations using Azure API Management should prioritize patching this vulnerability to protect administrative access and sensitive APIs.",
+      "id": "cve-2026-125568-defender-identity-dos",
+      "title": "CVE-2026-125568: Microsoft Defender for Identity Denial of Service Vulnerability",
+      "summary": "Uncontrolled recursion in Microsoft Defender for Identity allows attackers to trigger a denial of service over the network. Organizations should apply the available security patch to prevent disruption to identity threat detection and response capabilities.",
       "category": "Security Advisory",
       "source": "MSRC Security Update Guide",
       "date": "December 2026",
       "importance": "high",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125568"
     },
     {
-      "id": "azure-center-sap-solutions-remote-code-execution-cve-2026-133300",
-      "title": "CVE-2026-133300: Azure Center for SAP Solutions Remote Code Execution Vulnerability",
-      "summary": "Incorrect authorization in Azure Center for SAP Solutions permits unauthorized attackers to execute code remotely over the network. This critical vulnerability affects organizations running SAP workloads on Azure and requires immediate patching.",
+      "id": "cve-2026-134152-ad-lds-eop",
+      "title": "CVE-2026-134152: Windows Active Directory Lightweight Directory Services Elevation of Privilege",
+      "summary": "Improper communication channel restrictions in AD LDS allow authorized attackers to escalate privileges locally. Administrators should prioritize patching to prevent unauthorized privilege elevation in directory services.",
       "category": "Security Advisory",
       "source": "MSRC Security Update Guide",
       "date": "December 2026",
       "importance": "high",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300"
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134152"
     },
     {
-      "id": "entra-hard-deletion-protection",
-      "title": "Public Preview: Hard Deletion Protection in Microsoft Entra",
-      "summary": "Hard deletion protection prevents critical Microsoft Entra objects like Agent IDs from being permanently deleted, allowing admins time to investigate and restore accidentally or maliciously deleted items. This feature enhances identity governance by reducing the risk of accidental identity loss in hybrid environments.",
-      "category": "Feature Update",
-      "source": "Microsoft Entra Release Notes",
-      "date": "November 2026",
+      "id": "cve-2026-142726-ads-eop",
+      "title": "CVE-2026-142726: Active Directory Domain Services Elevation of Privilege",
+      "summary": "A use-after-free vulnerability in Windows Active Directory allows authorized attackers to elevate privileges locally. Organizations should apply patches to protect domain-joined systems from privilege escalation attacks.",
+      "category": "Security Advisory",
+      "source": "MSRC Security Update Guide",
+      "date": "December 2026",
       "importance": "high",
-      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142726"
     },
     {
-      "id": "entra-role-enabled-group-sync",
-      "title": "Public Preview: Role-Enabled Group Synchronization",
-      "summary": "Cross-tenant synchronization now supports role-assignable security groups, allowing admins to keep privileged group membership aligned across Microsoft Entra tenants without manual recreation. This simplifies identity governance for organizations managing multiple tenants while maintaining per-tenant role control.",
-      "category": "Feature Update",
-      "source": "Microsoft Entra Release Notes",
-      "date": "November 2026",
+      "id": "cve-2026-141572-sharepoint-eop",
+      "title": "CVE-2026-141572: Microsoft Office SharePoint Elevation of Privilege",
+      "summary": "An authentication bypass in SharePoint allows authorized attackers to escalate privileges over the network. Admins should patch affected systems to prevent unauthorized access to SharePoint resources and sensitive governance data.",
+      "category": "Security Advisory",
+      "source": "MSRC Security Update Guide",
+      "date": "December 2026",
       "importance": "high",
-      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
-    },
-    {
-      "id": "entra-backup-recovery-premium",
-      "title": "Public Preview: Microsoft Entra Backup and Recovery Premium Plan",
-      "summary": "The Premium plan extends daily backup retention of critical identity objects from 7 to 30 days, providing a longer recovery window for administrators. This enhancement strengthens disaster recovery capabilities for organizations managing critical identity infrastructure.",
-      "category": "Feature Update",
-      "source": "Microsoft Entra Release Notes",
-      "date": "November 2026",
-      "importance": "medium",
-      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
-    },
-    {
-      "id": "entra-guest-lifecycle-policies-ga",
-      "title": "General Availability: Guest Lifecycle Policies in Lifecycle Workflows",
-      "summary": "Tenant-wide guest lifecycle policies now automatically disable or remove guest accounts based on attestation, inactivity, access, and sponsor status checks. This governance capability reduces manual overhead and improves security posture by automatically managing guest account lifecycles.",
-      "category": "Feature Update",
-      "source": "Microsoft Entra Release Notes",
-      "date": "November 2026",
-      "importance": "medium",
-      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
-    },
-    {
-      "id": "entra-guest-sponsorship-my-account",
-      "title": "General Availability: Guest Sponsorship in My Account",
-      "summary": "Sponsors can now view and manage the guest accounts they sponsor directly in My Account, complementing automated guest lifecycle policies with ongoing sponsor oversight. This enhances visibility and accountability for guest access within organizations.",
-      "category": "Feature Update",
-      "source": "Microsoft Entra Release Notes",
-      "date": "November 2026",
-      "importance": "medium",
-      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
-    },
-    {
-      "id": "entra-access-reviews-access-packages",
-      "title": "Public Preview: User-Centric Access Reviews for Access Packages",
-      "summary": "Access reviews now include access package assignments alongside group and application access in a unified review experience, with denied decisions automatically removing corresponding assignments. This simplifies identity governance workflows and strengthens access controls.",
-      "category": "Feature Update",
-      "source": "Microsoft Entra Release Notes",
-      "date": "November 2026",
-      "importance": "medium",
-      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
-    },
-    {
-      "id": "entra-ad-group-enforcement-ga",
-      "title": "General Availability: AD Group Enforcement",
-      "summary": "AD group enforcement ensures that membership changes to designated Active Directory groups can only be made through Microsoft Entra provisioning, preventing unauthorized modifications. This feature strengthens security and maintains alignment between cloud and on-premises identities.",
-      "category": "Feature Update",
-      "source": "Microsoft Entra Release Notes",
-      "date": "November 2026",
-      "importance": "high",
-      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
-    },
-    {
-      "id": "entra-access-package-drift-detection",
-      "title": "General Availability: Access Package Drift Detection",
-      "summary": "Access package drift reports help admins identify where real-world access diverges from policy intent, flagging over-granted permissions or missing assignments for remediation. This capability enables organizations to maintain compliance and reduce security risks from privilege creep.",
-      "category": "Feature Update",
-      "source": "Microsoft Entra Release Notes",
-      "date": "November 2026",
-      "importance": "medium",
-      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141572"
     },
     {
       "id": "pim-only-mode-azure-rbac",
       "title": "Public Preview: PIM-Only Mode for Azure RBAC",
-      "summary": "PIM-only mode ensures all Azure role assignments are managed exclusively through Privileged Identity Management, eliminating standing permissions and direct role assignments. This feature significantly hardens Azure access control by forcing time-limited, justified role activation.",
+      "summary": "A new PIM-only mode ensures all Azure role assignments must be managed exclusively through Privileged Identity Management, eliminating standing assignments and enforcing just-in-time access. This prevents unauthorized direct Azure role modifications and improves compliance posture for organizations managing Azure resources.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
@@ -123,29 +53,9 @@
       "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
     },
     {
-      "id": "pim-activate-roles-my-access",
-      "title": "Public Preview: Activate Eligible Roles and Connect to Azure Resources from My Access",
-      "summary": "Users can now view and activate their eligible role assignments across Azure RBAC resources in a single My Access portal, with direct connection capability to resources like virtual machines and Kubernetes services via Azure Cloud Shell. This consolidates privileged access management and improves user experience for role activation.",
-      "category": "Feature Update",
-      "source": "Microsoft Entra Release Notes",
-      "date": "November 2026",
-      "importance": "medium",
-      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
-    },
-    {
-      "id": "pim-new-admin-experience",
-      "title": "Public Preview: New PIM Admin Experience",
-      "summary": "An updated PIM admin interface introduces improved role assignment management, session management with Azure Bastion recording, and consolidated audit logs for better administrative oversight. These enhancements streamline privileged access governance and improve audit trail visibility.",
-      "category": "Feature Update",
-      "source": "Microsoft Entra Release Notes",
-      "date": "November 2026",
-      "importance": "medium",
-      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
-    },
-    {
-      "id": "pim-least-privilege-activation",
+      "id": "least-privilege-role-activation-pim",
       "title": "Public Preview: Least-Privilege Role Activation and Role Recommendations in PIM",
-      "summary": "PIM now allows users to activate lower-privileged Azure resource roles where policy permits, with optional Microsoft Security Copilot recommendations, while admins can convert active assignments to eligible to reduce standing access. This capability enforces least-privilege principles and improves security posture.",
+      "summary": "PIM now allows users to activate lower-privileged Azure resource roles when policy permits and request Security Copilot role recommendations based on context. Admins can convert standing assignments to eligible assignments, significantly reducing standing privilege attack surface.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
@@ -153,54 +63,134 @@
       "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
     },
     {
-      "id": "purview-dlp-copilot-studio-agents",
-      "title": "Microsoft Purview: DLP for Copilot Studio Agents",
-      "summary": "Data Loss Prevention policies can now protect sensitive data in Copilot Studio agent interactions by blocking information in prompts, responses, and tool calls based on sensitive information types. This extends DLP coverage to AI agent workloads, enabling organizations to prevent data leakage through AI applications.",
+      "id": "guest-lifecycle-policies-workflows",
+      "title": "General Availability: Guest Lifecycle Policies in Lifecycle Workflows",
+      "summary": "Tenant-wide automated policies now monitor guest attestation, inactivity, access, and sponsor status, then disable or remove non-compliant accounts automatically. This reduces manual guest governance overhead and strengthens compliance by enforcing consistent guest lifecycle management across the organization.",
       "category": "Feature Update",
-      "source": "Microsoft 365 Roadmap",
-      "date": "December 2026",
+      "source": "Microsoft Entra Release Notes",
+      "date": "November 2026",
       "importance": "high",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582697"
+      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
     },
     {
-      "id": "purview-dlp-foundry-agents",
-      "title": "Microsoft Purview: DLP for Microsoft Foundry Agents",
-      "summary": "DLP policies can now protect interactions with Microsoft Foundry agents by blocking sensitive data in user prompts, agent responses, and tool operations, with matches visible in alerts and Activity Explorer. This extends data protection capabilities to Microsoft Foundry AI workloads in development.",
+      "id": "access-package-drift-detection",
+      "title": "General Availability: Detect Drift in Access Package Entitlements",
+      "summary": "New drift reports flag misalignment between intended access policy and actual assignments in entitlement management, surfacing over-granted permissions and missing assignments. Daily-refreshing reports enable quick remediation to restore governance alignment.",
+      "category": "Feature Update",
+      "source": "Microsoft Entra Release Notes",
+      "date": "November 2026",
+      "importance": "medium",
+      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
+    },
+    {
+      "id": "role-enabled-group-sync-cross-tenant",
+      "title": "Public Preview: Role-Enabled Group Synchronization",
+      "summary": "Cross-tenant synchronization now supports role-assignable security groups, allowing admins to keep privileged group membership aligned across tenants without manual recreation. Role assignments remain controlled per tenant, maintaining security isolation while reducing operational overhead.",
+      "category": "Feature Update",
+      "source": "Microsoft Entra Release Notes",
+      "date": "November 2026",
+      "importance": "high",
+      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
+    },
+    {
+      "id": "ad-group-enforcement-provisioning",
+      "title": "General Availability: Prevent Unauthorized Changes to Active Directory Groups",
+      "summary": "AD group enforcement ensures membership changes to designated security groups can only flow through Microsoft Entra provisioning, blocking unauthorized direct modifications. This protects privileged group integrity and maintains sync alignment between Entra and on-premises Active Directory.",
+      "category": "Feature Update",
+      "source": "Microsoft Entra Release Notes",
+      "date": "November 2026",
+      "importance": "high",
+      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
+    },
+    {
+      "id": "hard-deletion-protection-entra",
+      "title": "Public Preview: Hard Deletion Protection",
+      "summary": "Hard deletion protection prevents critical Microsoft Entra objects—such as Agent IDs—from being permanently deleted, providing a recovery window for investigation of accidental or malicious deletions. This safety net reduces risk of unintended identity object loss in high-stakes environments.",
+      "category": "Feature Update",
+      "source": "Microsoft Entra Release Notes",
+      "date": "November 2026",
+      "importance": "medium",
+      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
+    },
+    {
+      "id": "entra-backup-recovery-premium",
+      "title": "Public Preview: Microsoft Entra Backup and Recovery Premium",
+      "summary": "The Premium tier extends daily backup retention from 7 days to 30 days for critical identity objects, offering more recovery point options during incident response. Organizations with high availability requirements can enable this through the Microsoft 365 admin center.",
+      "category": "Feature Update",
+      "source": "Microsoft Entra Release Notes",
+      "date": "November 2026",
+      "importance": "medium",
+      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
+    },
+    {
+      "id": "user-centric-access-reviews-access-packages",
+      "title": "Public Preview: User-Centric Access Reviews for Access Packages",
+      "summary": "Access package assignments now appear in user-centric access reviews alongside group and application access, allowing reviewers to assess all entitlements in one place with denial decisions automatically removing assignments. This simplifies governance workflows and reduces review complexity.",
+      "category": "Feature Update",
+      "source": "Microsoft Entra Release Notes",
+      "date": "November 2026",
+      "importance": "medium",
+      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
+    },
+    {
+      "id": "guest-sponsorship-my-account",
+      "title": "General Availability: Guest Sponsorship in My Account",
+      "summary": "Sponsors can now view and manage the guests they sponsor directly in My Account, complementing automated guest lifecycle policies with ongoing sponsor oversight. This brings sponsors into the guest governance loop, improving visibility and accountability.",
+      "category": "Feature Update",
+      "source": "Microsoft Entra Release Notes",
+      "date": "November 2026",
+      "importance": "medium",
+      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
+    },
+    {
+      "id": "new-pim-admin-experience",
+      "title": "Public Preview: New PIM Admin Experience",
+      "summary": "An updated PIM console includes a new role assignment management blade, session recording for Azure Bastion, and consolidated audit logging. These enhancements streamline privileged access administration and improve audit trail completeness.",
+      "category": "Feature Update",
+      "source": "Microsoft Entra Release Notes",
+      "date": "November 2026",
+      "importance": "medium",
+      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
+    },
+    {
+      "id": "my-access-pim-role-activation",
+      "title": "Public Preview: Activate Eligible Roles and Connect to Azure Resources from My Access",
+      "summary": "Users can now view active and eligible Azure RBAC role assignments across all resources in My Access and activate roles or connect via Azure Cloud Shell in one interface. This centralizes role activation and resource access, improving user experience and reducing context switching.",
+      "category": "Feature Update",
+      "source": "Microsoft Entra Release Notes",
+      "date": "November 2026",
+      "importance": "medium",
+      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
+    },
+    {
+      "id": "dlp-microsoft-foundry-agents",
+      "title": "Microsoft Purview: Data Loss Prevention for Microsoft Foundry Agents",
+      "summary": "Admins can now apply DLP policies to agents built in Microsoft Foundry to block sensitive information in prompts, responses, and tool calls. Policy matches surface in alerts and Activity Explorer, extending data protection to AI agent interactions.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
-      "importance": "high",
+      "importance": "medium",
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582698"
     },
     {
-      "id": "purview-dlp-cowork-sensitive-info-types",
-      "title": "Microsoft Purview: DLP Restrict Cowork Grounding on Sensitive Information",
-      "summary": "DLP policies can now restrict Microsoft Cowork from grounding AI responses on files and emails containing pre-classified sensitive information types without requiring labels. This feature prevents AI applications from using sensitive data while maintaining user access to content.",
+      "id": "dlp-copilot-studio-agents",
+      "title": "Microsoft Purview: Data Loss Prevention for Copilot Studio Agents",
+      "summary": "DLP policies now extend to Copilot Studio agents, allowing admins to prevent sensitive data exposure in AI agent interactions and log matches for investigation. This protects sensitive information flowing through copilot-driven workflows.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
       "importance": "medium",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582559"
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582697"
     },
     {
-      "id": "purview-dlm-archive-sharepoint",
-      "title": "Microsoft Purview: Data Lifecycle Management – Archive SharePoint Files Under Retention",
-      "summary": "Administrators can now include file archiving actions in SharePoint retention policies, moving inactive content to low-cost storage while maintaining discoverability and compliance. This enhancement reduces storage costs and improves data lifecycle governance without compromising compliance posture.",
+      "id": "dlp-policy-sync-performance-improvement",
+      "title": "Microsoft Purview: Faster Data Loss Prevention Policy Sync",
+      "summary": "DLP policy updates now sync across the organization in 30 minutes instead of up to 2 hours, ensuring protections take effect more quickly. This reduces the window where policy changes have not yet reached all endpoints.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
-      "importance": "medium",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=561208"
-    },
-    {
-      "id": "purview-dlm-sensitive-data-insights",
-      "title": "Microsoft Purview: Data Lifecycle Management – Sensitive Data Insights and Policy Recommendations",
-      "summary": "Purview provides insights on sensitive data in OneDrive and SharePoint with policy recommendations to help organizations better govern and retain sensitive information. This intelligence-driven approach improves compliance posture by guiding data security and retention decisions.",
-      "category": "Feature Update",
-      "source": "Microsoft 365 Roadmap",
-      "date": "December 2026",
-      "importance": "medium",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=562343"
+      "importance": "low",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=562994"
     }
   ]
 }
