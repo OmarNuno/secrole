@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-13T20:30:43.296Z",
-  "fetchedAt": "2026-12-13T20:30:43.296Z",
+  "lastUpdated": "2026-12-14T23:43:27.852Z",
+  "fetchedAt": "2026-12-14T23:43:27.852Z",
   "updates": [
     {
       "id": "purview-dlp-admin-units-copilot-cowork",
-      "title": "Microsoft Purview: Administrative Units Support for Copilot and Cowork DLP",
-      "summary": "Microsoft Purview DLP now extends Administrative Units support to Copilot, Copilot Chat, and Cowork, enabling delegated management of DLP policies to scoped administrators without granting tenant-wide permissions. This allows organizations to enforce regional, departmental, and regulatory boundaries on AI-powered tools while maintaining flexibility for existing tenant-wide policies.",
+      "title": "Microsoft Purview: Administrative Units Support for Copilot & Cowork DLP",
+      "summary": "Microsoft Purview DLP now supports Administrative Units for Copilot, Copilot Chat, and Cowork, enabling organizations to delegate DLP policy management to scoped administrators without granting tenant-wide permissions. This is especially valuable for multi-regional or departmentally-siloed enterprises that need to enforce data protection policies within defined boundaries.",
       "category": "Permission Change",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -13,79 +13,19 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575287"
     },
     {
-      "id": "adfs-email-spoofing-inbound-connector",
-      "title": "ADV260002 Microsoft Guidance on Email Spoofing Through Exchange Online Inbound Connector Configurations",
-      "summary": "Microsoft disclosed a technique allowing attackers to send spoofed email from their own Microsoft 365 tenant that appears to originate from a domain they do not control, potentially bypassing SPF and DMARC authentication checks under certain inbound connector configurations. Microsoft has deployed mitigations in Microsoft Defender for Office 365 to block such messages, but administrators should review their inbound connector settings to prevent exploitation.",
-      "category": "Security Advisory",
-      "source": "MSRC Security Update Guide",
-      "date": "December 2026",
-      "importance": "high",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002"
-    },
-    {
-      "id": "cve-2026-134152-ad-lds-eop",
-      "title": "CVE-2026-134152 Windows Active Directory Lightweight Directory Services Elevation of Privilege Vulnerability",
-      "summary": "An authorized attacker can exploit improper communication channel restrictions in Windows Active Directory Lightweight Directory Services to elevate privileges locally. Organizations using AD LDS should apply security patches to prevent internal privilege escalation attacks.",
-      "category": "Security Advisory",
-      "source": "MSRC Security Update Guide",
-      "date": "December 2026",
-      "importance": "high",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134152"
-    },
-    {
-      "id": "cve-2026-125568-defender-identity-dos",
-      "title": "CVE-2026-125568 Microsoft Defender for Identity Denial of Service Vulnerability",
-      "summary": "Uncontrolled recursion in Microsoft Defender for Identity allows unauthorized attackers to deny service over a network. Organizations relying on Defender for Identity for threat detection should apply the latest patches to prevent service disruption.",
-      "category": "Security Advisory",
-      "source": "MSRC Security Update Guide",
-      "date": "December 2026",
-      "importance": "high",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125568"
-    },
-    {
-      "id": "cve-2026-142726-ad-ds-eop",
-      "title": "CVE-2026-142726 Active Directory Domain Services Elevation of Privilege Vulnerability",
-      "summary": "A use-after-free vulnerability in Windows Active Directory allows authorized attackers to elevate privileges locally on domain controllers or joined systems. Patching AD DS is critical to prevent internal privilege escalation and lateral movement.",
-      "category": "Security Advisory",
-      "source": "MSRC Security Update Guide",
-      "date": "December 2026",
-      "importance": "high",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142726"
-    },
-    {
-      "id": "cve-2026-141572-sharepoint-eop",
-      "title": "CVE-2026-141572 Microsoft Office SharePoint Elevation of Privilege Vulnerability",
-      "summary": "An authentication bypass vulnerability in SharePoint allows authorized users to elevate privileges over a network through alternate authentication paths. SharePoint administrators should apply security updates to prevent unauthorized privilege escalation.",
-      "category": "Security Advisory",
-      "source": "MSRC Security Update Guide",
-      "date": "December 2026",
-      "importance": "high",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141572"
-    },
-    {
-      "id": "purview-priority-cleanup-exchange-retention",
-      "title": "Microsoft Purview: Priority Cleanup Secure Workflow for Exchange Retention Bypass",
-      "summary": "Microsoft Purview introduces a new Priority Cleanup feature that allows administrators to create recurring exceptions to delete items under broader retention policies and legal holds in Exchange, with built-in requirements for separate security roles, multiple approvers, and full audit trails. This enables controlled exceptions to retention policies while maintaining compliance and accountability.",
+      "id": "purview-priority-cleanup-exchange-legal-holds",
+      "title": "Microsoft Purview: Priority Cleanup Secure Workflow for Exchange Legal Holds and Retention",
+      "summary": "A new secure workflow in Data Lifecycle Management enables admins to create recurring exceptions to delete items under broader retention policies and legal holds in Exchange, with mandatory multi-party approval, audit trails, and a dedicated security role. Admins must carefully control who can bypass retention policies, as this affects compliance posture and eDiscovery obligations.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
-      "importance": "medium",
+      "importance": "high",
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=473493"
     },
     {
-      "id": "purview-adaptive-scope-lifecycle-status",
-      "title": "Microsoft Purview: Adaptive Scope Lifecycle Status Evaluation Control",
-      "summary": "Microsoft Purview Adaptive Scopes now offer administrators explicit control over lifecycle-state evaluation for recipients and site owners, ensuring that policy targeting and scope membership remain aligned with current organizational requirements. This improvement helps prevent scope drift and maintains consistent policy application as user and resource lifecycles change.",
-      "category": "Feature Update",
-      "source": "Microsoft 365 Roadmap",
-      "date": "December 2026",
-      "importance": "medium",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=572676"
-    },
-    {
-      "id": "purview-dlp-sensitive-files-cowork-search",
+      "id": "purview-dlp-cowork-sensitive-file-protection",
       "title": "Microsoft Purview: Data Loss Prevention for Cowork Prompts and Web Search",
-      "summary": "Microsoft Purview DLP policies now evaluate files uploaded, referenced, or attached in Cowork prompts for sensitive information types, blocking processing before content reaches the model and excluding sensitive files from web search. This extends DLP protection to AI-powered collaboration tools, covering local uploads, OneDrive, SharePoint files, and both out-of-box and custom sensitive information types.",
+      "summary": "DLP policies now evaluate files uploaded or referenced in Cowork prompts for sensitive information types and block processing before content reaches the model, excluding sensitive files from external web search. This extends existing Copilot DLP protections to AI-powered collaboration features and supports both built-in and custom SITs.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -93,9 +33,19 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580459"
     },
     {
+      "id": "purview-adaptive-scope-lifecycle-status",
+      "title": "Microsoft Purview: Adaptive Scope Lifecycle Status Evaluation Control",
+      "summary": "Administrators gain explicit control over how Adaptive Scopes evaluate recipient and site owner lifecycle states, ensuring policy targeting remains aligned as users and resources transition between active, inactive, and deleted states. This prevents outdated scope membership and improves compliance accuracy.",
+      "category": "Feature Update",
+      "source": "Microsoft 365 Roadmap",
+      "date": "December 2026",
+      "importance": "medium",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=572676"
+    },
+    {
       "id": "purview-auto-labeling-legacy-office-files",
-      "title": "Microsoft Purview: Auto-Labeling for Legacy Office File Formats",
-      "summary": "Microsoft Purview server-side auto-labeling now supports legacy Office formats (.doc, .xls, .ppt), allowing organizations to automatically evaluate and apply sensitivity labels to these older files in SharePoint and OneDrive. This addresses data protection gaps for legacy document formats still in use across many organizations.",
+      "title": "Microsoft Purview: Server-Side Auto-Labeling for Legacy Office Files",
+      "summary": "Auto-labeling now supports legacy Microsoft Office formats (.doc, .xls, .ppt) in SharePoint and OneDrive, automatically applying sensitivity labels based on content evaluation. This closes labeling gaps for older file formats that may otherwise slip through compliance controls.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -103,9 +53,9 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=574363"
     },
     {
-      "id": "purview-default-library-labels-data-at-rest",
+      "id": "purview-default-sharepoint-library-labels",
       "title": "Microsoft Purview: Apply Default SharePoint Library Labels to Data at Rest",
-      "summary": "Microsoft Purview now auto-labels existing SharePoint files to match the default sensitivity label configured on their document library, automatically closing labeling gaps for data at rest. This ensures consistent, secure-by-default protection across SharePoint without depending on manual user labeling actions.",
+      "summary": "Organizations can now automatically apply a document library's default sensitivity label to existing files, eliminating manual labeling gaps and enforcing consistent security-by-default across SharePoint without relying on user action. This simplifies compliance for unclassified or legacy content.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -113,9 +63,59 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575283"
     },
     {
+      "id": "msrc-adv260002-email-spoofing-exchange-online",
+      "title": "ADV260002: Email Spoofing via Exchange Online Inbound Connector Misconfiguration",
+      "summary": "Microsoft disclosed a technique allowing attackers to send emails from attacker-controlled tenants that appear to originate from domains they don't own, potentially bypassing SPF and DMARC checks. Microsoft has deployed mitigations in Defender for Office 365, but admins should audit inbound connector configurations to prevent exploitation.",
+      "category": "Security Advisory",
+      "source": "MSRC Security Update Guide",
+      "date": "December 2026",
+      "importance": "high",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002"
+    },
+    {
+      "id": "cve-2026-125568-defender-for-identity-dos",
+      "title": "CVE-2026-125568: Microsoft Defender for Identity Denial of Service",
+      "summary": "Uncontrolled recursion in Defender for Identity allows an unauthorized attacker to trigger a denial-of-service condition over the network, potentially disrupting identity monitoring and threat detection. Apply patches promptly to maintain endpoint protection and visibility.",
+      "category": "Security Advisory",
+      "source": "MSRC Security Update Guide",
+      "date": "December 2026",
+      "importance": "high",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125568"
+    },
+    {
+      "id": "cve-2026-134152-ad-lds-elevation-privilege",
+      "title": "CVE-2026-134152: Windows Active Directory Lightweight Directory Services Privilege Escalation",
+      "summary": "An authorized attacker can exploit improper endpoint communication restrictions in AD LDS to escalate local privileges. This affects hybrid identity environments where AD LDS is deployed and requires patching to prevent lateral movement.",
+      "category": "Security Advisory",
+      "source": "MSRC Security Update Guide",
+      "date": "December 2026",
+      "importance": "high",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134152"
+    },
+    {
+      "id": "cve-2026-141572-sharepoint-elevation-privilege",
+      "title": "CVE-2026-141572: Microsoft SharePoint Elevation of Privilege via Authentication Bypass",
+      "summary": "An authorized attacker can bypass authentication in SharePoint to escalate privileges over the network, potentially gaining unauthorized access to sensitive documents and content. Organizations must patch to prevent compromised accounts from gaining unintended permissions.",
+      "category": "Security Advisory",
+      "source": "MSRC Security Update Guide",
+      "date": "December 2026",
+      "importance": "high",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141572"
+    },
+    {
+      "id": "cve-2026-142726-ad-ds-elevation-privilege",
+      "title": "CVE-2026-142726: Active Directory Domain Services Elevation of Privilege",
+      "summary": "A use-after-free vulnerability in Windows Active Directory allows an authorized attacker to escalate local privileges, potentially compromising domain-joined systems and identity infrastructure. Patch this critical vulnerability to prevent privilege escalation attacks.",
+      "category": "Security Advisory",
+      "source": "MSRC Security Update Guide",
+      "date": "December 2026",
+      "importance": "high",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142726"
+    },
+    {
       "id": "entra-hard-deletion-protection",
-      "title": "Microsoft Entra: Hard Deletion Protection (Preview)",
-      "summary": "Microsoft Entra introduces hard deletion protection, preventing permanent deletion of critical identity objects such as Agent IDs and giving teams time to investigate and restore accidentally or maliciously deleted items. This safety mechanism is particularly valuable for maintaining identity infrastructure stability in large organizations.",
+      "title": "Public Preview: Hard Deletion Protection in Microsoft Entra",
+      "summary": "Hard deletion protection prevents critical Microsoft Entra objects—such as Agent IDs—from being permanently deleted, giving teams time to investigate and restore accidental or malicious deletions. This is essential for minimizing downtime and ensuring disaster recovery capability in hybrid environments.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
@@ -124,8 +124,8 @@
     },
     {
       "id": "entra-role-enabled-group-sync",
-      "title": "Microsoft Entra: Role-Enabled Group Synchronization (Preview)",
-      "summary": "Microsoft Entra now supports role-enabled group synchronization for cross-tenant sync, allowing admins to synchronize role-assignable security groups between tenants while keeping role assignments controlled per tenant. This simplifies privileged group management across multi-tenant environments without duplicating roles in each tenant.",
+      "title": "Public Preview: Role-Enabled Group Synchronization in Cross-Tenant Sync",
+      "summary": "Admins can now synchronize role-assignable security groups across Microsoft Entra tenants while keeping role assignments controlled per tenant, eliminating the need to recreate privileged groups in each tenant. This simplifies multi-tenant identity governance and reduces duplication.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
@@ -134,8 +134,8 @@
     },
     {
       "id": "entra-backup-recovery-premium",
-      "title": "Microsoft Entra: Backup and Recovery Premium Plan (Preview)",
-      "summary": "Microsoft Entra Backup and Recovery Premium extends daily backup retention from 7 days to 30 days for critical identity objects, providing administrators a larger recovery window and more recovery point options. This is particularly important for organizations with stringent disaster recovery requirements.",
+      "title": "Public Preview: Microsoft Entra Backup and Recovery Premium Plan",
+      "summary": "The Premium backup plan extends retention from 7 to 30 days for critical identity objects, providing longer recovery windows and more flexibility for incident response and compliance requirements. Admins enable it via Microsoft 365 Backup in the M365 admin center.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
@@ -144,8 +144,8 @@
     },
     {
       "id": "entra-guest-lifecycle-policies-ga",
-      "title": "Microsoft Entra: Guest Lifecycle Policies in Lifecycle Workflows (GA)",
-      "summary": "Guest lifecycle policies are now generally available in Microsoft Entra Lifecycle Workflows, allowing tenant-wide automated policies to check attestation, inactivity, and access status, then disable or remove guest accounts that no longer meet requirements. Sponsors are notified of these lifecycle events, improving governance of external user access.",
+      "title": "General Availability: Guest Lifecycle Policies in Lifecycle Workflows",
+      "summary": "Tenant-wide policies now automatically disable or remove guest accounts based on attestation, inactivity, access, and sponsor status, with sponsor notifications. This reduces manual guest management overhead and enforces consistent access reviews across the organization.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
@@ -154,8 +154,8 @@
     },
     {
       "id": "entra-guest-sponsorship-my-account",
-      "title": "Microsoft Entra: Guest Sponsorship Management in My Account (GA)",
-      "summary": "Sponsors can now view and manage the guests they sponsor directly within My Account, complementing guest lifecycle policies with ongoing, decentralized guest governance. This empowers sponsors to take active roles in managing guest access without requiring IT intervention for routine updates.",
+      "title": "General Availability: Guest Sponsorship Management in My Account",
+      "summary": "Sponsors can now view and manage the guest accounts they sponsor directly in My Account, bringing sponsors into ongoing governance workflows alongside automated lifecycle policies. This increases accountability and visibility for external user access.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
@@ -164,8 +164,8 @@
     },
     {
       "id": "entra-access-reviews-access-packages",
-      "title": "Microsoft Entra: User-Centric Access Reviews for Access Packages (Preview)",
-      "summary": "Microsoft Entra Access Reviews now include access packages alongside group and application access, allowing reviewers to assess a user's complete access profile in a single review. Denied decisions automatically remove the corresponding access package assignment, streamlining the review process.",
+      "title": "Public Preview: User-Centric Access Reviews for Access Packages",
+      "summary": "Access reviews now include access package assignments alongside group and application access, allowing reviewers to assess a user's complete entitlement posture in one review. Denied decisions automatically remove the corresponding package assignment.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
@@ -173,9 +173,9 @@
       "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
     },
     {
-      "id": "entra-ad-group-enforcement-provisioning",
-      "title": "Microsoft Entra: AD Group Enforcement for Active Directory Provisioning (GA)",
-      "summary": "Microsoft Entra Cloud Sync now supports AD group enforcement, restricting membership changes to designated Active Directory groups so they can only be modified through Entra provisioning. This prevents unauthorized AD changes and maintains alignment between identity sources and active directory.",
+      "id": "entra-ad-group-enforcement",
+      "title": "General Availability: AD Group Enforcement for Provisioning Control",
+      "summary": "AD group enforcement ensures membership changes to designated Active Directory groups can only be made through Microsoft Entra provisioning, preventing unauthorized modifications and enforcing alignment between cloud and on-premises directories. This strengthens hybrid identity security.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
@@ -184,8 +184,8 @@
     },
     {
       "id": "entra-access-package-drift-detection",
-      "title": "Microsoft Entra: Access Package Entitlement Drift Detection (GA)",
-      "summary": "Microsoft Entra now provides access package drift reports that identify gaps between assigned access and actual entitlements, flagging over-granted permissions and missing assignments with single-click remediation. These reports refresh daily and help ensure entitlement management policies remain aligned with actual access.",
+      "title": "General Availability: Access Package Drift Detection Reports",
+      "summary": "New drift reports identify misalignments between intended access package policies and real-world assignments, flagging over-granted permissions or missing entitlements so admins can restore compliance with one click. Reports refresh daily for continuous visibility.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
@@ -194,8 +194,8 @@
     },
     {
       "id": "entra-pim-only-mode-azure-rbac",
-      "title": "Microsoft Entra: PIM-Only Mode for Azure RBAC (Preview)",
-      "summary": "Microsoft Entra PIM introduces PIM-only mode for Azure RBAC, ensuring all role assignments are managed exclusively through Privileged Identity Management, eliminating standing assignments and enforcing just-in-time access. This significantly reduces the attack surface for Azure resource access.",
+      "title": "Public Preview: PIM-Only Mode for Azure RBAC",
+      "summary": "PIM-only mode ensures all Azure role assignments are exclusively managed through Privileged Identity Management, eliminating standing assignments and enforcing just-in-time access. This reduces the attack surface and improves compliance with least-privilege principles.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
