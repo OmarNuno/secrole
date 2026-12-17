@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-16T16:24:53.886Z",
-  "fetchedAt": "2026-12-16T16:24:53.886Z",
+  "lastUpdated": "2026-12-17T11:59:48.499Z",
+  "fetchedAt": "2026-12-17T11:59:48.499Z",
   "updates": [
     {
       "id": "dlp-cowork-sensitive-file-protection",
-      "title": "Microsoft Purview: Data Loss Prevention – Protect Sensitive Files in Cowork Prompts and Web Search",
-      "summary": "Microsoft Purview DLP now scans files uploaded or referenced in Cowork prompts for sensitive information types and blocks processing if matches are found, preventing sensitive data from reaching AI models or external web searches. This protection extends to local uploads, OneDrive, SharePoint files, and supports both built-in and custom sensitive information types, leveraging existing Copilot DLP policy configurations.",
+      "title": "Microsoft Purview DLP: Sensitive File Protection in Cowork Prompts and Web Search",
+      "summary": "Microsoft Purview DLP now evaluates files uploaded or referenced in Cowork prompts for sensitive information and blocks processing if matches are found, preventing sensitive content from reaching AI models or external web search. This protects against accidental exposure of sensitive data through AI-assisted workflows and applies to local uploads, OneDrive, SharePoint, and cloud attachments.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -13,9 +13,9 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580459"
     },
     {
-      "id": "dlp-cowork-grounding-restriction-sit",
-      "title": "Microsoft Purview: Data Loss Prevention – Restrict Cowork Grounding on Pre-Classified Sensitive Content",
-      "summary": "Admins can now add a condition in Copilot & Cowork DLP policies to prevent Cowork from grounding responses on files and emails containing pre-classified sensitive information types. This restricts AI model access to sensitive data without changing user permissions or content discoverability, offering granular control over what data AI systems can reference.",
+      "id": "dlp-cowork-grounding-restriction",
+      "title": "Microsoft Purview DLP: Restrict Cowork Grounding on Pre-classified Sensitive Content",
+      "summary": "Admins can now add a \"Content contains sensitive information types\" condition to Copilot & Cowork DLP policies to prevent Cowork from using files and emails with pre-classified sensitive data as grounding sources. This prevents AI models from processing sensitive content while maintaining user access and discoverability.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -23,19 +23,9 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582559"
     },
     {
-      "id": "dlp-alert-auto-resolution-tagging",
-      "title": "Microsoft Purview: Data Loss Prevention – Rule-Based Alert Auto-Resolution and Tagging",
-      "summary": "DLP administrators can now create rules to automatically resolve low-risk alerts and tag alerts for routing based on predefined business criteria, reducing alert fatigue and improving triage efficiency. Once defined, these rules apply continuously to new alerts, allowing teams to focus on genuine security concerns while streamlining alert management workflows.",
-      "category": "Feature Update",
-      "source": "Microsoft 365 Roadmap",
-      "date": "December 2026",
-      "importance": "medium",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=568371"
-    },
-    {
-      "id": "dlp-admin-units-copilot-support",
-      "title": "Microsoft Purview: Data Loss Prevention – Administrative Units Support for Copilot & Cowork DLP",
-      "summary": "Microsoft Purview DLP now supports Administrative Units for Copilot, Copilot Chat, and Cowork policies, allowing organizations to delegate DLP policy management to scoped administrators without granting tenant-wide permissions. This enables regional, departmental, and regulatory boundary enforcement while maintaining backward compatibility with existing tenant-wide policies.",
+      "id": "dlp-admin-units-copilot",
+      "title": "Microsoft Purview DLP: Administrative Units Support for Copilot and Cowork",
+      "summary": "DLP now extends Administrative Units support to Copilot, Copilot Chat, and Cowork, enabling organizations to delegate policy management to scoped administrators based on regional, departmental, or regulatory boundaries. This allows fine-grained DLP governance without granting tenant-wide permissions while preserving tenant-level policies.",
       "category": "Permission Change",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -43,19 +33,29 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575287"
     },
     {
-      "id": "purview-permissions-audit-log-improvements",
-      "title": "Microsoft Purview: Permissions Audit Log Improvements",
-      "summary": "Microsoft Purview's audit logs now provide enhanced visibility into role and scoped-role access decisions within the portal, making it easier for administrators to troubleshoot access issues and verify authorization outcomes. This improvement helps security teams maintain clear records of who accessed what permissions and when.",
+      "id": "dlp-alert-auto-resolution-tagging",
+      "title": "Microsoft Purview DLP: Alert Auto-Resolution and Rule-Based Tagging",
+      "summary": "DLP now supports rule-based alert auto-resolution and tagging, allowing admins to define rules that automatically resolve low-priority alerts and categorize alerts for routing. This reduces alert triage workload by filtering predictable, low-severity alerts and organizing remaining alerts by business process or department.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
       "importance": "medium",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=568371"
+    },
+    {
+      "id": "purview-permissions-audit-log-improvements",
+      "title": "Microsoft Purview: Permissions Audit Log Improvements",
+      "summary": "Purview audit logs now provide enhanced visibility into role and scoped-role access decisions for portal access, helping admins troubleshoot authorization issues and monitor who can access what. This improves transparency around RBAC enforcement and access control decisions.",
+      "category": "Feature Update",
+      "source": "Microsoft 365 Roadmap",
+      "date": "December 2026",
+      "importance": "high",
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=573447"
     },
     {
       "id": "endpoint-dlp-file-extension-curation",
-      "title": "Endpoint Data Loss Prevention – Pre-Curated File Extension List",
-      "summary": "Endpoint DLP now provides a curated list of supported file extensions for the file extension policy condition, replacing manual free-form text entry and eliminating the risk of unsupported extensions creating gaps in protection. This improvement reduces endpoint processing overhead and enhances policy reliability by ensuring only scannable file types are matched.",
+      "title": "Endpoint DLP: Pre-curated File Extension List for Policy Conditions",
+      "summary": "Endpoint DLP now provides a pre-curated list of supported file extensions instead of free-form text entry, eliminating gaps from unsupported extensions and reducing unnecessary processing overhead. This improves policy reliability and ensures consistent endpoint protection.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -64,8 +64,8 @@
     },
     {
       "id": "endpoint-dlp-jit-audit-scoping",
-      "title": "Microsoft Purview: Endpoint DLP – Just-In-Time Audit User and Group Scoping",
-      "summary": "Administrators can now include or exclude specific users or user groups from Just-In-Time (JIT) Audit in Endpoint DLP, ensuring audit logs are generated only for targeted users or groups. This granular scoping capability reduces audit noise and improves investigation efficiency for high-risk users or departments.",
+      "title": "Endpoint DLP: Scope Just-In-Time Audit to Specific Users or Groups",
+      "summary": "Admins can now include or exclude users and user groups from Just-In-Time (JIT) Audit in Endpoint DLP, ensuring audits are generated only for specified targets. This enables granular audit scoping for compliance and performance optimization.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -73,19 +73,9 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=562991"
     },
     {
-      "id": "sensitivity-label-grouping-modernization",
-      "title": "Microsoft Purview: Sensitivity Label Grouping Modernization",
-      "summary": "Microsoft Purview's sensitivity labeling scheme is being simplified to use modern label groupings instead of parent labels, improving label usability and administrative organization. This change makes it easier for admins to structure and manage their label taxonomy without altering the user label experience.",
-      "category": "Feature Update",
-      "source": "Microsoft 365 Roadmap",
-      "date": "December 2026",
-      "importance": "medium",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=386901"
-    },
-    {
       "id": "purview-adaptive-scope-lifecycle-status",
       "title": "Microsoft Purview: Adaptive Scope Evaluation with Recipient and Site Owner Lifecycle Status",
-      "summary": "Microsoft Purview Adaptive Scopes now allow administrators explicit control over how lifecycle states (active, inactive, etc.) of recipients and site owners are evaluated when determining scope membership. This ensures DLP policies automatically adjust based on user lifecycle changes, maintaining proper policy targeting without manual intervention.",
+      "summary": "Administrators now have explicit control over how Adaptive Scopes evaluate recipient and site owner lifecycle states, ensuring policy targeting remains aligned with organizational requirements as users join, leave, or change status. This prevents over- or under-scoping of policies based on stale data.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -93,19 +83,29 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=572676"
     },
     {
-      "id": "purview-built-in-classifiers-improvement",
-      "title": "Microsoft Purview: Improved Built-In Classifiers",
-      "summary": "Microsoft is enhancing its built-in classifiers to detect sensitive data types with greater precision and reliability, with improvements rolling out on an ongoing basis. More accurate classification reduces false positives and negatives in DLP and content discovery workflows.",
+      "id": "purview-sensitivity-label-grouping-modernization",
+      "title": "Microsoft Purview: Sensitivity Label Grouping Modernization",
+      "summary": "Sensitivity label configuration has been simplified to use a flat structure of labels and label groupings instead of parent-child hierarchies, improving label usability and admin configuration. This modernizes how admins organize and categorize labels for better clarity.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
-      "importance": "medium",
+      "importance": "low",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=386901"
+    },
+    {
+      "id": "purview-builtin-classifiers-improvements",
+      "title": "Microsoft Purview: Improved Built-in Classifiers for Sensitive Data Detection",
+      "summary": "Microsoft is enhancing its built-in classifiers to identify sensitive data with greater precision and reliability on an ongoing basis. This improves DLP, Information Protection, and Records Management classification accuracy.",
+      "category": "Feature Update",
+      "source": "Microsoft 365 Roadmap",
+      "date": "December 2026",
+      "importance": "low",
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579195"
     },
     {
       "id": "entra-hard-deletion-protection",
-      "title": "Public Preview – Hard Deletion Protection in Microsoft Entra",
-      "summary": "Microsoft Entra now offers hard deletion protection that prevents critical identity objects, such as Agent IDs, from being permanently deleted, giving teams time to investigate and restore accidentally or maliciously deleted items. This feature is part of the new Entra Backup and Recovery service, adding a safety layer for essential identity infrastructure.",
+      "title": "Microsoft Entra: Hard Deletion Protection",
+      "summary": "Hard deletion protection prevents critical Microsoft Entra objects such as Agent IDs from being permanently deleted, giving administrators time to investigate and recover from accidental or malicious deletions. This protects against data loss in critical identity infrastructure.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
@@ -114,8 +114,8 @@
     },
     {
       "id": "entra-role-enabled-group-sync",
-      "title": "Public Preview – Role-Enabled Group Synchronization in Microsoft Entra",
-      "summary": "Microsoft Entra's cross-tenant synchronization now supports role-assignable security groups, allowing admins to sync privileged groups across tenants while keeping role assignments scoped per tenant. This eliminates the need to manually recreate sensitive groups in multiple tenants while maintaining fine-grained access control.",
+      "title": "Microsoft Entra: Role-Enabled Group Synchronization in Cross-Tenant Sync",
+      "summary": "Admins can now synchronize role-assignable security groups across Microsoft Entra tenants while keeping role assignments controlled per tenant, eliminating the need to recreate privileged groups in each tenant. This simplifies multi-tenant privileged group management while maintaining per-tenant authorization.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
@@ -124,8 +124,8 @@
     },
     {
       "id": "entra-backup-recovery-premium",
-      "title": "Public Preview – Microsoft Entra Backup and Recovery Premium Plan",
-      "summary": "Microsoft Entra introduces a Premium backup plan that extends retention to 30 days (versus 7 days in Standard) for critical identity objects, giving administrators more recovery point options during incidents. The plan is managed through Microsoft 365 Backup in the Microsoft 365 admin center.",
+      "title": "Microsoft Entra: Backup and Recovery Premium Plan",
+      "summary": "The Premium backup plan extends retention of critical identity object backups from 7 to 30 days, providing a longer recovery window for restoration. This gives organizations more flexibility in choosing recovery points after incidents or accidental deletions.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
@@ -133,9 +133,9 @@
       "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
     },
     {
-      "id": "lifecycle-workflows-guest-lifecycle-policies-ga",
-      "title": "General Availability – Guest Lifecycle Policies in Lifecycle Workflows",
-      "summary": "Guest lifecycle policies are now generally available, allowing tenant-wide automated governance of guest accounts based on attestation, inactivity, access, and sponsor status. Policies automatically disable or remove guests who no longer meet retention criteria and notify sponsors, reducing manual guest access reviews.",
+      "id": "entra-guest-lifecycle-policies-ga",
+      "title": "Microsoft Entra: Guest Lifecycle Policies in Lifecycle Workflows (GA)",
+      "summary": "Guest lifecycle policies automatically disable or remove guest accounts based on attestation, inactivity, access, and sponsor status, with sponsor notifications. This helps organizations enforce guest access governance at scale without manual intervention.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
@@ -143,9 +143,9 @@
       "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
     },
     {
-      "id": "my-account-guest-sponsorship",
-      "title": "General Availability – Guest Sponsorship Management in My Account",
-      "summary": "Sponsors can now view and manage the guest accounts they sponsor directly within My Account, complementing automated guest lifecycle policies with direct sponsor oversight. This brings sponsors into the ongoing guest governance loop without requiring administrative tools.",
+      "id": "entra-guest-sponsorship-my-account",
+      "title": "Microsoft Entra: Guest Sponsorship Management in My Account",
+      "summary": "Sponsors can now view and manage the guest accounts they sponsor directly from My Account, complementing automated guest lifecycle policies. This brings sponsors into active guest governance and improves transparency around sponsored guest access.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
@@ -153,9 +153,9 @@
       "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
     },
     {
-      "id": "access-reviews-user-centric-access-packages",
-      "title": "Public Preview – User-Centric Access Reviews for Access Packages",
-      "summary": "Access Reviews now supports access packages alongside group and application assignments, enabling reviewers to assess a user's complete access surface in a single review. Denied decisions automatically remove the corresponding access package assignment, streamlining the review and remediation workflow.",
+      "id": "entra-access-reviews-access-packages",
+      "title": "Microsoft Entra: User-Centric Access Reviews for Access Packages",
+      "summary": "Access reviews now include access package assignments alongside group and application access, allowing reviewers to assess a user's total entitlements in one review. Denied decisions automatically remove the corresponding access package assignment.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
@@ -163,9 +163,9 @@
       "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
     },
     {
-      "id": "ad-group-enforcement-prevent-unauthorized-changes",
-      "title": "General Availability – AD Group Enforcement to Prevent Unauthorized Changes",
-      "summary": "AD group enforcement now ensures that membership changes to designated Active Directory groups can only be made through Microsoft Entra provisioning, blocking unauthorized direct modifications. This keeps user and group membership aligned across on-premises and cloud while preventing security bypasses.",
+      "id": "entra-ad-group-enforcement",
+      "title": "Microsoft Entra: AD Group Enforcement to Prevent Unauthorized Changes",
+      "summary": "AD group enforcement ensures that changes to designated Active Directory groups can only occur through Microsoft Entra provisioning, blocking unauthorized modifications. This protects the integrity of on-premises groups that sync with Entra.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
@@ -173,19 +173,19 @@
       "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
     },
     {
-      "id": "entitlement-management-access-package-drift-detection",
-      "title": "General Availability – Access Package Drift Detection in Entitlement Management",
-      "summary": "Access package drift reports now help administrators identify where actual access diverges from policy-defined entitlements, flagging over-granted permissions or missing assignments. Daily refreshing reports enable quick remediation to restore alignment with entitlement policy intent.",
+      "id": "entra-access-package-drift-reports",
+      "title": "Microsoft Entra: Access Package Entitlement Drift Detection",
+      "summary": "Drift reports identify where actual access diverges from intended policy, flagging over-granted permissions and missing assignments with automated remediation. Daily refresh and automatic alignment help maintain governance posture.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
-      "importance": "high",
+      "importance": "medium",
       "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
     },
     {
       "id": "pim-only-mode-azure-rbac",
-      "title": "Public Preview – PIM-Only Mode for Azure RBAC",
-      "summary": "PIM-only mode for Azure RBAC ensures all Azure role assignments are managed exclusively through Privileged Identity Management, eliminating standing assignments and enforcing just-in-time activation across the Azure subscription. This significantly reduces the attack surface from persistent high-privilege roles.",
+      "title": "Privileged Identity Management: PIM-Only Mode for Azure RBAC",
+      "summary": "PIM-only mode ensures all Azure role assignments are managed exclusively through Privileged Identity Management, eliminating standing assignments and enforcing just-in-time activation. This strengthens Azure RBAC governance by centralizing privileged access management.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
@@ -193,9 +193,9 @@
       "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
     },
     {
-      "id": "pim-activate-roles-my-access-azure-resources",
-      "title": "Public Preview – Activate Eligible Roles and Connect to Azure Resources from My Access",
-      "summary": "Users can now view active and eligible role assignments across Azure RBAC resources (virtual machines, Cosmos DB, AKS) in My Access and activate roles or connect directly via Azure Cloud Shell. This consolidates the user experience for privileged Azure resource access in a single interface.",
+      "id": "pim-activate-roles-my-access",
+      "title": "Privileged Identity Management: Activate Eligible Roles and Connect to Azure Resources from My Access",
+      "summary": "Users can now view active and eligible role assignments across Azure RBAC resources in one place and directly connect to those resources via Azure Cloud Shell from My Access. This streamlines privileged access workflows and improves role activation visibility.",
       "category": "Feature Update",
       "source": "Microsoft Entra Release Notes",
       "date": "November 2026",
