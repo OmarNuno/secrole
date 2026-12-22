@@ -71,3 +71,7 @@ Platform facts and API behavior should be grounded in primary Microsoft document
 - read-only investigation from state-changing remediation
 
 Microsoft Learn and Microsoft Graph documentation remain the source of truth when platform behavior changes.
+
+### Security and identity announcements
+
+`/announcements` is an independent editorial hub for major Microsoft security, identity and AI releases. Articles have stable URLs, official source links, availability, a SecRole Perspective, safe test suggestions and searchable, pre-rendered content. It complements the existing `/updates` feed. See [the editorial workflow](docs/ANNOUNCEMENTS_EDITORIAL_WORKFLOW.md).

@@ -2,18 +2,26 @@
 
 > Microsoft Entra ID and Microsoft Purview role, identity, permission, and least-privilege reference for IT administrators and security engineers.
 
-SecRole combines searchable role intelligence, comparison tools, official-source updates, and practical Microsoft Entra and Microsoft Purview knowledge references. Technical pages are grounded in Microsoft Learn, Microsoft Graph, Exchange Online, Azure, and product documentation and include a visible last-reviewed date.
+SecRole combines searchable role intelligence, comparison tools, official-source updates, and practical Microsoft Entra knowledge guides. Technical reference pages are grounded in Microsoft Learn and Microsoft Graph documentation and include a visible last-reviewed date.
 
 ## Published pages
 
+- [Microsoft Security & Identity Announcements](https://www.secrole.com/announcements): Understand major Microsoft security, identity and AI releases, their enterprise impact, availability and practical governance considerations.
+- [Microsoft Perception Incident Remediation Agent: from alert to action](https://www.secrole.com/announcements/microsoft-perception-incident-remediation-agent): Microsoft is introducing an agent that helps security teams investigate and respond to compromised identities, starting with service principals.
+- [Microsoft Perception MCP server brings security workflows to AI tools](https://www.secrole.com/announcements/microsoft-perception-mcp-server): Microsoft's Perception MCP server connects agentic security capabilities to supported development and AI workflows.
+- [Microsoft Perception: what agentic security means for enterprise teams](https://www.secrole.com/announcements/microsoft-perception-agentic-security): Explore Microsoft's coordinated approach to AI-assisted security testing, defense and improvement, and what it means for enterprise governance.
+- [Identity Risk Reduction Agent: using AI to reduce identity exposure](https://www.secrole.com/announcements/microsoft-identity-risk-reduction-agent): Microsoft's Identity Risk Reduction Agent helps identify opportunities to reduce human identity risk through stronger authentication and access policies.
+- [Microsoft Entra Agent ID: governing AI agents as identities](https://www.secrole.com/announcements/microsoft-entra-agent-id): Microsoft Entra Agent ID introduces dedicated identity capabilities for AI agents and a new governance challenge for enterprise identity teams.
+- [Post-Quantum Identity Readiness](https://www.secrole.com/post-quantum): Discover, assess and prepare Active Directory and Microsoft Entra cryptographic dependencies with evidence-based migration guidance.
+- [The Quantum Challenge: What Changed and What to Do](https://www.secrole.com/post-quantum/understanding-the-threat): Understand quantum threats to RSA and ECC, NIST standards, and actionable identity migration priorities.
 - [Microsoft Entra & Purview Role Library](https://www.secrole.com/): Search Microsoft Entra ID and Microsoft Purview roles, compare risk, review permissions, and find least-privilege alternatives.
 - [Microsoft Role Overlap Analyzer](https://www.secrole.com/analyzer): Compare Microsoft Entra and Purview roles to identify overlapping permissions, excess privilege, and possible least-privilege alternatives.
 - [Microsoft Entra & Purview Role Advisor](https://www.secrole.com/advisor): Describe an access requirement and use SecRole's role intelligence to investigate relevant Microsoft Entra and Purview roles.
 - [Microsoft Entra Service Principals: Complete Reference](https://www.secrole.com/service-principals): Understand Microsoft Entra service principals, application objects, app IDs vs. object IDs, permissions, consent, authentication, and governance.
-- [Microsoft Entra Role Governance: Complete Reference](https://www.secrole.com/role-governance): Govern Microsoft Entra role definitions, direct and group assignments, PIM eligibility and activation, custom roles, Administrative Unit scope, emergency access, and recurring reviews.
-- [Microsoft Purview Administration and Role Governance: Complete Reference](https://www.secrole.com/purview-governance): Govern Microsoft Purview role groups, mapped Entra roles, Administrative Units, temporary access, eDiscovery cases, compliance boundaries, sensitive-content roles, Data Map, and Unified Catalog permissions.
+- [Microsoft Entra Role Governance: Complete Reference](https://www.secrole.com/role-governance): Govern Microsoft Entra role definitions, direct and group assignments, PIM eligibility and activation, scope, emergency access, custom roles, and recurring reviews.
+- [Microsoft Purview Administration and Role Governance: Complete Reference](https://www.secrole.com/purview-governance): Govern Microsoft Purview role groups, mapped Entra roles, Administrative Units, temporary access, eDiscovery cases, compliance boundaries, sensitive content, Data Map, and Unified Catalog permissions.
 - [Microsoft Entra & Purview Updates](https://www.secrole.com/updates): Track Microsoft Entra ID and Purview role, permission, security, and roadmap updates curated from official Microsoft sources.
-- [SecRole Microsoft Identity Knowledge Library](https://www.secrole.com/knowledge): Browse practical Microsoft Entra, Microsoft Purview, workload identity, permission, PIM, role-group, eDiscovery, data-governance, migration, credential, and troubleshooting references from SecRole.
+- [SecRole Microsoft Identity Knowledge Library](https://www.secrole.com/knowledge): Browse practical Microsoft Entra, Microsoft Purview, workload identity, permission, PIM, role-group, eDiscovery, data-governance, migration, and troubleshooting guides from SecRole.
 - [Application ID vs. Object ID vs. Tenant ID in Microsoft Entra](https://www.secrole.com/service-principals/identifiers): Choose the correct Microsoft Entra application, service principal, and tenant ID for OAuth, Microsoft Graph, Azure RBAC, and troubleshooting.
 - [Service Principal Permissions and Admin Consent](https://www.secrole.com/service-principals/permissions-and-consent): Reconcile configured API permissions, admin consent, app-role assignments, delegated grants, and access-token claims in Microsoft Entra.
 - [Managed Identities and Workload Identity Federation](https://www.secrole.com/service-principals/managed-identities): Choose and implement system-assigned or user-assigned managed identities and federated workload authentication without long-lived secrets.
@@ -21,16 +29,13 @@ SecRole combines searchable role intelligence, comparison tools, official-source
 - [Microsoft Entra Service Principal Troubleshooting Guide](https://www.secrole.com/service-principals/troubleshooting): Troubleshoot Microsoft Entra service principal object lookup, credentials, consent, token claims, assignments, Conditional Access, logs, and recovery.
 - [How to Review a Service Principal for Security Risk](https://www.secrole.com/service-principals/security-review): Audit Microsoft Entra service principal ownership, provenance, permissions, credentials, activity, risk detections, Conditional Access, and lifecycle controls.
 - [Service Principal Credential Expiration and Rotation](https://www.secrole.com/service-principals/credential-lifecycle): Inventory, prioritize, rotate, contain, and retire Microsoft Entra application secrets and certificates without causing an outage.
-- [Microsoft Entra PIM Role Settings and Eligible Assignments](https://www.secrole.com/role-governance/privileged-identity-management): Design eligible assignments, activation controls, approvers, notifications, evidence, and standing-access migration.
-- [Role-Assignable Groups and Delegated Role Administration](https://www.secrole.com/role-governance/role-assignable-groups): Create, inventory, govern, troubleshoot, and retire role-assignable groups, ownership, membership, PIM for Groups, and delegated control paths.
-- [Microsoft Entra Custom Roles, Scope, and Administrative Units](https://www.secrole.com/role-governance/custom-roles-and-scope): Design, inventory, scope, test, troubleshoot, and retire custom roles, Administrative Units, restricted management boundaries, and application-specific delegation.
+- [Microsoft Entra PIM Role Settings and Eligible Assignments](https://www.secrole.com/role-governance/privileged-identity-management): Design and review Microsoft Entra PIM eligible assignments, activation duration, MFA, authentication context, approvals, notifications, evidence, and standing-access migration.
+- [Role-Assignable Groups and Delegated Role Administration](https://www.secrole.com/role-governance/role-assignable-groups): Create, inventory, govern, troubleshoot, and retire Microsoft Entra role-assignable groups, ownership, membership, PIM for Groups, and delegated control paths.
+- [Microsoft Entra Custom Roles, Scope, and Administrative Units](https://www.secrole.com/role-governance/custom-roles-and-scope): Design, inventory, scope, test, troubleshoot, and retire Microsoft Entra custom roles, Administrative Units, restricted management boundaries, and application-specific delegation.
 
 ## Content principles
 
 - Prefer Microsoft primary documentation for platform facts and API behavior.
-- Distinguish Microsoft Entra roles, Azure RBAC, application roles, Microsoft Purview role groups, case access, content roles, catalog roles, Data Map roles, and source-resource permissions.
-- Distinguish principals, role definitions, role groups, member sources, assignment states, direct access, inherited access, temporary access, case membership, and searchable-content boundaries.
-- Reduce the permission set, sensitive-content capability, and assignment scope before relying on PIM or monitoring controls.
-- Distinguish requested permissions from tenant grants and configuration from runtime or target-solution evidence.
+- Distinguish requested permissions from tenant grants and configuration from runtime evidence.
 - Provide read-only investigation commands before change or remediation examples.
 - Treat Microsoft documentation as the source of truth when platform behavior changes.

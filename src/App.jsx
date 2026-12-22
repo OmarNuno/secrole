@@ -6,6 +6,8 @@ import RoleLibrary from "./pages/RoleLibrary";
 import OverlapAnalyzer from "./pages/OverlapAnalyzer";
 import AIAdvisor from "./pages/AIAdvisor";
 import Updates from "./pages/Updates";
+import { Announcements, AnnouncementArticle, AnnouncementNotFound } from "./pages/Announcements";
+import { announcements } from "./data/announcements.js";
 import Knowledge from "./pages/Knowledge";
 import PostQuantum, { QuantumChallenge } from "./pages/PostQuantum";
 import "./pages/KnowledgeHubs.css";
@@ -42,6 +44,9 @@ export default function App() {
           <Route path="/analyzer" element={<OverlapAnalyzer />} />
           <Route path="/advisor" element={<AIAdvisor />} />
           <Route path="/updates" element={<Updates />} />
+          <Route path="/announcements" element={<Announcements />} />
+          {announcements.map((article) => <Route key={article.slug} path={article.path} element={<AnnouncementArticle article={article} />} />)}
+          <Route path="/announcements/*" element={<AnnouncementNotFound />} />
           <Route path="/knowledge" element={<Knowledge />} />
           <Route path="/post-quantum" element={<PostQuantum />} />
           <Route path="/post-quantum/understanding-the-threat" element={<QuantumChallenge />} />
