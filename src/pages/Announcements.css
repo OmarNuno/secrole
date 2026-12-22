@@ -1,0 +1,32 @@
+.ann-wrap { max-width: 1120px; margin: 0 auto; padding: 42px 24px 64px; color: var(--text); }
+.ann-wrap a { color: var(--entra); text-decoration: none; }
+.ann-wrap a:hover { text-decoration: underline; }
+.ann-wrap a:focus-visible, .ann-controls :focus-visible { outline: 2px solid var(--entra); outline-offset: 4px; }
+.ann-hero { margin-bottom: 28px; }
+.ann-hero h1 { font-size: clamp(28px, 4vw, 43px); line-height: 1.2; letter-spacing: -.035em; margin: 12px 0; }
+.ann-hero > p { max-width: 740px; font-size: 17px; line-height: 1.65; color: var(--text-muted); margin: 10px 0; }
+.ann-muted, .ann-dates, .ann-foot { color: var(--text-muted); font-size: 13px; }
+.ann-hero > .ann-muted { font-size: 14px; }
+.ann-controls { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; margin: 0 0 24px; }
+.ann-controls label { display: grid; gap: 8px; font-size: 13px; font-weight: 600; }
+.ann-controls input, .ann-controls select { min-width: 0; width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg-elevated); color: var(--text); font: inherit; }
+.ann-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.ann-card { display: flex; flex-direction: column; gap: 12px; padding: 22px; border: 1px solid var(--border); border-radius: 12px; background: var(--bg-elevated); }
+.ann-card h2 { font-size: 20px; line-height: 1.35; margin: 0; }
+.ann-card h2 a { color: var(--text); }
+.ann-card p { margin: 0; line-height: 1.65; color: var(--text-muted); }
+.ann-badges, .ann-dates, .ann-foot { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.ann-category, .ann-status { font-size: 12px; padding: 4px 8px; border: 1px solid var(--border); border-radius: 6px; font-weight: 600; }
+.ann-category { color: var(--entra); background: var(--entra-bg); border-color: var(--entra-border); }
+.ann-status { color: var(--text-muted); background: var(--bg); }
+.ann-foot { justify-content: space-between; margin-top: auto; padding-top: 8px; }
+.ann-note { margin-top: 28px; line-height: 1.6; }
+.ann-detail { max-width: 850px; }
+.ann-breadcrumb { margin-bottom: 24px; color: var(--text-muted); font-size: 14px; }
+.ann-detail section { margin: 26px 0; }
+.ann-detail section h2 { font-size: 21px; line-height: 1.35; margin: 0 0 8px; }
+.ann-detail section p, .ann-detail li { font-size: 16px; line-height: 1.75; margin: 0; }
+.ann-detail ul { padding-left: 23px; }
+.ann-detail li { margin: 6px 0; }
+.ann-detail .ann-perspective { border: 1px solid var(--entra-border); border-left: 4px solid var(--entra); background: var(--entra-bg); padding: 20px; border-radius: 10px; }
+@media (max-width: 660px) { .ann-wrap { padding: 28px 18px 42px; } .ann-grid, .ann-controls { grid-template-columns: 1fr; } .ann-card { padding: 18px; } .ann-detail .ann-perspective { padding: 16px; } }

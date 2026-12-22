@@ -21,6 +21,7 @@ export default function Nav() {
     { to: "/knowledge", label: "Knowledge", badge: "NEW" },
     { to: "/post-quantum", label: "Post-Quantum" },
     { to: "/updates", label: "Updates" },
+    { to: "/announcements", label: "Announcements" },
   ];
 
   const closeMenu = () => setMenuOpen(false);
@@ -34,7 +35,7 @@ export default function Nav() {
         || pathname === "/purview-governance"
         || pathname.startsWith("/purview-governance/");
     }
-    if (to === "/post-quantum") return pathname === to || pathname.startsWith(to + "/");
+    if (to === "/post-quantum" || to === "/announcements") return pathname === to || pathname.startsWith(to + "/");
     return pathname === to;
   };
 
@@ -53,6 +54,7 @@ export default function Nav() {
           .nav-drawer { display: none !important; }
           .nav-drawer-overlay { display: none !important; }
         }
+        @media (max-width: 1399px) { .nav-role-counts { display: none !important; } }
         .nav-drawer {
           position: fixed;
           top: 0; right: 0; bottom: 0;
@@ -105,7 +107,7 @@ export default function Nav() {
         position: "sticky", top: 0, zIndex: 50,
       }}>
         <div style={{
-          maxWidth: 1200, margin: "0 auto", padding: "0 20px",
+          maxWidth: 1500, margin: "0 auto", padding: "0 20px",
           display: "flex", alignItems: "center", justifyContent: "space-between", height: 60,
         }}>
           <Link to="/" style={{ display: "flex", alignItems: "center", gap: 10, textDecoration: "none", flexShrink: 0 }}>
@@ -143,7 +145,7 @@ export default function Nav() {
           </nav>
 
           <div className="nav-stats" style={{ alignItems: "center", gap: 16 }}>
-            <div style={{ display: "flex", gap: 14, fontSize: 12, color: "var(--text-faint)" }}>
+            <div className="nav-role-counts" style={{ display: "flex", gap: 14, fontSize: 12, color: "var(--text-faint)" }}>
               <span><b style={{ color: "var(--entra)" }}>{entraCount}</b> Entra</span>
               <span><b style={{ color: "var(--purview)" }}>{purviewCount}</b> Purview</span>
               <span><b style={{ color: "var(--critical)" }}>{criticalCount}</b> Critical</span>

@@ -1,6 +1,10 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { announcementSchema } from "../src/data/announcements.js";
+import { AnnouncementIndexContent, AnnouncementArticleContent } from "../src/pages/announcementContent.js";
 import { publishedPages } from "../src/data/sitePages.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -22,6 +26,7 @@ function replaceRequired(html, pattern, replacement, label) {
 }
 
 function buildPageSchema(page, canonicalUrl) {
+  if (page.kind.startsWith("announcement-")) return announcementSchema(page);
   if (page.kind === "knowledge-index") {
     return {
       "@context": "https://schema.org",
@@ -52,7 +57,7 @@ function buildPageSchema(page, canonicalUrl) {
 function buildRouteHtml(template, page) {
   const fullTitle = page.title.includes(SITE_NAME) ? page.title : `${page.title} | ${SITE_NAME}`;
   const canonicalUrl = `${SITE_URL}${page.path}`;
-  const openGraphType = page.kind === "knowledge-index" ? "website" : "article";
+  const openGraphType = ["knowledge-index", "announcement-index"].includes(page.kind) ? "website" : "article";
   let html = template;
 
   html = replaceRequired(html, /<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(fullTitle)}</title>`, "title");
@@ -71,15 +76,20 @@ function buildRouteHtml(template, page) {
     `    <script type="application/ld+json" data-secrole-schema="page">${schemaJson}</script>\n  </head>`,
   );
 
+  if (page.kind.startsWith("announcement-")) {
+    const content = page.kind === "announcement-index" ? createElement(AnnouncementIndexContent) : createElement(AnnouncementArticleContent, { article: page });
+    const body = renderToStaticMarkup(createElement("main", null, content));
+    html = replaceRequired(html, /<div id="root"><\/div>/, () => `<div id="root">${body}</div>`, "root");
+  }
   return html;
 }
 
 const template = await readFile(path.join(DIST_DIR, "index.html"), "utf8");
-const knowledgeKinds = new Set(["knowledge-index", "knowledge-hub", "knowledge-guide"]);
+const knowledgeKinds = new Set(["knowledge-index", "knowledge-hub", "knowledge-guide", "announcement-index", "announcement-article"]);
 const routePages = publishedPages.filter((page) => knowledgeKinds.has(page.kind));
 
 for (const page of routePages) {
-  if (!page.lastModified) throw new Error(`Knowledge page ${page.id} requires lastModified for route metadata.`);
+  if (!page.lastModified) throw new Error(`Published page ${page.id} requires lastModified for route metadata.`);
 
   const relativeFile = `${page.path.replace(/^\//, "")}.html`;
   const outputFile = path.join(DIST_DIR, relativeFile);

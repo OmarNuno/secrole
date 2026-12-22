@@ -236,6 +236,9 @@ export default function Updates() {
         )}
       </div>
 
+      <p style={{ marginBottom: 22, fontSize: 14, color: "var(--text-muted)" }}>
+        For plain-language analysis of major security and AI releases, see <Link to="/announcements">Security &amp; Identity Announcements</Link>.
+      </p>
       <MandatoryMfaAlert />
 
       {/* Category filters */}
