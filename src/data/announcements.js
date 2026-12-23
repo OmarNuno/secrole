@@ -4,10 +4,43 @@ export const announcementIndex = {
   id: "announcements", path: "/announcements", kind: "announcement-index",
   status: "published", title: "Microsoft Security & Identity Announcements",
   description: "Understand major Microsoft security, identity and AI releases, their enterprise impact, availability and practical governance considerations.",
-  lastModified: "2026-12-22", priority: 0.9, changeFrequency: "weekly",
+  lastModified: "2026-12-23", priority: 0.9, changeFrequency: "weekly",
 };
 
 const articles = [
+  {
+    "slug": "microsoft-exposure-graph-ai-business-roles",
+    "title": "Microsoft Exposure Management: AI-inferred business roles and departments",
+    "category": "Identity governance",
+    "availability": "Limited public preview",
+    "announced": "2026-12-21",
+    "published": "2026-12-23",
+    "lastModified": "2026-12-23",
+    "description": "Microsoft adds AI-inferred business context to identity exposure analysis, with important boundaries for governance decisions.",
+    "what": "Microsoft Security Exposure Management introduced two properties for user nodes in its enterprise exposure graph: effectiveBusinessRoles and effectiveDepartments. AI maps job titles and department attributes from Entra ID or on-premises Active Directory to standardized business categories. Each result includes inferred labels, a confidence level and information about how and when the inference was made.",
+    "why": "Identity teams often inherit inconsistent job titles and department names from different business units. Normalized context could help analysts explore exposure across comparable groups and identify records that deserve closer review. These labels describe inferred business context, not actual Entra administrator assignments, application permissions or HR-approved entitlements.",
+    "access": "Microsoft documented limited public preview on December 21, 2026. The properties are available through the enterprise exposure graph in Defender advanced hunting, not as new directory attributes. Exposure Management generally supports qualifying licenses such as Microsoft 365 E5 in public-cloud tenants; the release note does not specify additional preview eligibility or pricing. Microsoft says the properties are not currently used to determine asset criticality.",
+    "perspective": "Treat inferred classifications as a signal, not an authorization decision. An employee with a misleading job title could be classified incorrectly even when the model reports high confidence. Keep authoritative HR records, approved access policies and actual assignments separate. Human review should precede any access change based on inferred context.",
+    "test": "In an eligible lab tenant, use the Microsoft Learn example against ExposureGraphNodes in advanced hunting. Compare a small set of inferred roles and departments against known directory and HR test records. Include missing or ambiguous titles, review confidence and inference timestamps, and record disagreements without changing any permissions.",
+    "sources": [
+      {
+        "label": "Microsoft Learn: Exposure Management release notes",
+        "url": "https://learn.microsoft.com/en-us/security-exposure-management/whats-new#effective-business-roles-and-departments-for-users-limited-public-preview"
+      },
+      {
+        "label": "Microsoft Learn: Prerequisites and support",
+        "url": "https://learn.microsoft.com/en-us/security-exposure-management/prerequisites"
+      },
+      {
+        "label": "Microsoft Learn: Query the enterprise exposure graph",
+        "url": "https://learn.microsoft.com/en-us/security-exposure-management/query-enterprise-exposure-graph"
+      }
+    ],
+    "related": [
+      "/role-governance",
+      "/analyzer"
+    ]
+  },
   {
     slug: "microsoft-perception-incident-remediation-agent",
     title: "Microsoft Perception Incident Remediation Agent: from alert to action",
@@ -82,9 +115,10 @@ const articles = [
 ];
 
 export const announcements = articles.map((article) => ({
+  published: "2026-12-22", lastModified: "2026-12-22",
   ...article, id: article.slug, path: `/announcements/${article.slug}`,
   parentId: announcementIndex.id, kind: "announcement-article", status: "published",
-  published: "2026-12-22", lastModified: "2026-12-22", changeFrequency: "monthly", priority: 0.8,
+  changeFrequency: "monthly", priority: 0.8,
 })).sort((a, b) => (b.announced || "").localeCompare(a.announced || "") || a.title.localeCompare(b.title));
 
 export const announcementPages = [announcementIndex, ...announcements];
