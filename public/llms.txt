@@ -7,6 +7,7 @@ SecRole combines searchable role intelligence, comparison tools, official-source
 ## Published pages
 
 - [Microsoft Security & Identity Announcements](https://www.secrole.com/announcements): Understand major Microsoft security, identity and AI releases, their enterprise impact, availability and practical governance considerations.
+- [Microsoft Defender SOCHealth: monitoring security automation and agent actions](https://www.secrole.com/announcements/microsoft-defender-sochealth-automation-monitoring): Microsoft Defender introduces a health telemetry table for tracking automation outcomes, approval delays and integration failures, including supported agent-triggered actions.
 - [Microsoft Perception Incident Remediation Agent: from alert to action](https://www.secrole.com/announcements/microsoft-perception-incident-remediation-agent): Microsoft is introducing an agent that helps security teams investigate and respond to compromised identities, starting with service principals.
 - [Microsoft Perception MCP server brings security workflows to AI tools](https://www.secrole.com/announcements/microsoft-perception-mcp-server): Microsoft's Perception MCP server connects agentic security capabilities to supported development and AI workflows.
 - [Microsoft Perception: what agentic security means for enterprise teams](https://www.secrole.com/announcements/microsoft-perception-agentic-security): Explore Microsoft's coordinated approach to AI-assisted security testing, defense and improvement, and what it means for enterprise governance.
