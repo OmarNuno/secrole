@@ -4,10 +4,48 @@ export const announcementIndex = {
   id: "announcements", path: "/announcements", kind: "announcement-index",
   status: "published", title: "Microsoft Security & Identity Announcements",
   description: "Understand major Microsoft security, identity and AI releases, their enterprise impact, availability and practical governance considerations.",
-  lastModified: "2026-12-22", priority: 0.9, changeFrequency: "weekly",
+  lastModified: "2026-12-24", priority: 0.9, changeFrequency: "weekly",
 };
 
 const articles = [
+  {
+    "slug": "microsoft-defender-sochealth-automation-monitoring",
+    "title": "Microsoft Defender SOCHealth: monitoring security automation and agent actions",
+    "category": "Security operations",
+    "availability": "Preview",
+    "announced": "2026-12-24",
+    "published": "2026-12-24",
+    "lastModified": "2026-12-24",
+    "description": "Microsoft Defender introduces a health telemetry table for tracking automation outcomes, approval delays and integration failures, including supported agent-triggered actions.",
+    "what": "Microsoft documented the new SOCHealth advanced hunting table in December 2026, with supporting guidance dated December 24. Its initial coverage is actions and playbooks executed as Defender actions, including those initiated by security agents, detection rules and automatic attack disruption. Records share an OperationId for each execution and describe progress, outcomes and reasons for failures.",
+    "why": "When a security agent requests containment or a playbook calls an identity integration, an approval delay or authentication failure can leave a response unfinished. The new telemetry helps operations teams investigate those gaps and correlate the action with its recorded outcome rather than assuming that a requested action succeeded.",
+    "access": "The table is in preview; an exact tenant rollout date and feature-specific licensing are not confirmed. It requires advanced hunting access, covers the entire eligible tenant, and retains records for 90 days without historical backfill. Government and sovereign clouds are excluded. Sentinel connector playbooks are tracked separately in SentinelHealth. Schema and behavior may change.",
+    "perspective": "SecRole recommends assigning ownership for automation failures and reviewing who can access tenant-wide telemetry. An action result is not proof that the intended security state was achieved. Verify the target system independently, especially before retrying a timed-out identity action. Missing records do not establish that automation is healthy.",
+    "test": "In an eligible non-production tenant, use a harmless Defender action against a disposable resource. Query SOCHealth by ResourceType DefenderAction and OperationId, compare the observed status with the target system, and inspect approval and failure records. Begin with read-only hunting and separately validate permissions before configuring custom detections.",
+    "sources": [
+      {
+        "label": "Microsoft Learn: Defender XDR release notes",
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new"
+      },
+      {
+        "label": "Microsoft Learn: SOCHealth overview",
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/sochealth-overview"
+      },
+      {
+        "label": "Microsoft Learn: Monitor automation health",
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/sochealth-monitor-automation"
+      },
+      {
+        "label": "Microsoft Learn: SOCHealth schema",
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-sochealth-table"
+      }
+    ],
+    "related": [
+      "/announcements/microsoft-perception-incident-remediation-agent",
+      "/service-principals/security-review",
+      "/service-principals/troubleshooting"
+    ]
+  },
   {
     slug: "microsoft-perception-incident-remediation-agent",
     title: "Microsoft Perception Incident Remediation Agent: from alert to action",
@@ -84,7 +122,7 @@ const articles = [
 export const announcements = articles.map((article) => ({
   ...article, id: article.slug, path: `/announcements/${article.slug}`,
   parentId: announcementIndex.id, kind: "announcement-article", status: "published",
-  published: "2026-12-22", lastModified: "2026-12-22", changeFrequency: "monthly", priority: 0.8,
+  published: article.published || "2026-12-22", lastModified: article.lastModified || "2026-12-22", changeFrequency: "monthly", priority: 0.8,
 })).sort((a, b) => (b.announced || "").localeCompare(a.announced || "") || a.title.localeCompare(b.title));
 
 export const announcementPages = [announcementIndex, ...announcements];
