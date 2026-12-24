@@ -55,3 +55,13 @@ test("HTML without JavaScript contains discovery links, full articles and offici
     for (const source of a.sources) assert.ok(html.includes(source.url));
   }
 });
+
+// New articles must not overwrite the publication dates of the launch articles.
+test("announcement dates are preserved across editorial batches", () => {
+  const launch = announcements.find((a) => a.slug === "microsoft-entra-agent-id");
+  const newArticle = announcements.find((a) => a.slug === "microsoft-exposure-graph-ai-business-roles");
+  assert.equal(launch.published, "2026-12-22");
+  assert.equal(newArticle.published, "2026-12-23");
+  assert.ok(newArticle.lastModified >= newArticle.published);
+  assert.ok(announcementIndex.lastModified >= newArticle.lastModified);
+});
