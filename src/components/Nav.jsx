@@ -19,6 +19,7 @@ export default function Nav() {
     { to: "/analyzer", label: "Overlap Analyzer" },
     { to: "/advisor", label: "AI Advisor" },
     { to: "/knowledge", label: "Knowledge", badge: "NEW" },
+    { to: "/academy", label: "Academy" },
     { to: "/post-quantum", label: "Post-Quantum" },
     { to: "/updates", label: "Updates" },
     { to: "/announcements", label: "Announcements" },
@@ -35,7 +36,7 @@ export default function Nav() {
         || pathname === "/purview-governance"
         || pathname.startsWith("/purview-governance/");
     }
-    if (to === "/post-quantum" || to === "/announcements") return pathname === to || pathname.startsWith(to + "/");
+    if (to === "/post-quantum" || to === "/announcements" || to === "/academy") return pathname === to || pathname.startsWith(to + "/");
     return pathname === to;
   };
 
@@ -54,7 +55,9 @@ export default function Nav() {
           .nav-drawer { display: none !important; }
           .nav-drawer-overlay { display: none !important; }
         }
-        @media (max-width: 1399px) { .nav-role-counts { display: none !important; } }
+        @media (max-width: 1499px) { .nav-role-counts { display: none !important; } }
+        @media (min-width: 1100px) and (max-width: 1499px) { .nav-desktop .nav-link { padding: 6px 7px; font-size: 12px; white-space: nowrap; } }
+        .nav-drawer { overflow-y: auto; }
         .nav-drawer {
           position: fixed;
           top: 0; right: 0; bottom: 0;

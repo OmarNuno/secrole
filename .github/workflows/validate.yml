@@ -41,3 +41,7 @@ jobs:
         run: node scripts/pqc-browser-check.mjs
         env:
           PLAYWRIGHT_MODULE: ${{ runner.temp }}/secrole-browser/node_modules/playwright/index.mjs
+      - name: Smoke test Academy desktop and mobile
+        run: node scripts/academy-browser-check.mjs
+        env:
+          PLAYWRIGHT_MODULE: ${{ runner.temp }}/secrole-browser/node_modules/playwright/index.mjs
