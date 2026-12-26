@@ -25,6 +25,7 @@ Live site: [secrole.com](https://www.secrole.com)
 | `/academy` | SecRole Academy certification hub |
 | `/academy/sc-300` | SC-300 exam study roadmap and practical scenarios |
 | `/academy/sc-300/practice` | 100 original questions, quizzes, flashcards and local progress |
+| `/academy/sc-300/mock-exam` | Timed practice exams, domain results and study recommendations |
 
 ## Technology
 

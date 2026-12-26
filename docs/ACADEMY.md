@@ -57,3 +57,11 @@ changed JavaScript/JSX lint, production build and local Chromium checks at
 1440, 1100 and 390 pixels passed. Browser coverage includes week links, quiz
 grading, explanations, reload persistence, missed-only flashcards, reset and
 layout. Hosted CI and authenticated Vercel preview remain review gates.
+
+## Phase 3 — timed mock exams and study recommendations (December 26, 2026)
+
+The new /academy/sc-300/mock-exam route has 20 questions/30 minutes and 40 questions/60 minutes, allocated [4,6,5,5] and [9,11,10,10] within the published skills-at-a-glance domain ranges. The existing original 100-question bank is reused, so repeated exposure can inflate scores. Formats and raw score are independent practice, not the official exam format or a pass prediction. The official outline was checked December 26.
+
+The wall-clock deadline auto-submits on expiry, with navigation, review flags, confirmation for early submission and post-exam answer explanations. Unanswered questions count as incorrect. Completed summaries (up to 10) are stored separately from existing quiz progress, only in this browser. Reload/navigation discards an unfinished attempt; no accounts or cross-device sync. The dashboard shows practice coverage, latest mock domain results and prioritized study links; missed and unanswered practice filters are separate. Daily streaks/challenges and real tenant labs remain future.
+
+SEO: distinct search intent and route metadata, canonical, shared prerendered content, sitemap and llms entry, internal links to the certification roadmap and practice. Production and Search Console indexing remain post-merge checks. The local executor failed to start; hosted regression/build/browser checks are required for this branch. No live tenant access or test is involved.

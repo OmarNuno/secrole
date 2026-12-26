@@ -20,9 +20,10 @@ export function progressSummary(progress, questions = sc300Questions) {
   return { attempted: answered.length, correct, total: questions.length };
 }
 
-export function questionsFor(domain, progress, missedOnly = false) {
+export function questionsFor(domain, progress, missedOnly = false, unattemptedOnly = false) {
   return sc300Questions.filter(q => (domain === "all" || q.domain === domain)
-    && (!missedOnly || progress[q.id] === false));
+    && (!missedOnly || progress[q.id] === false)
+    && (!unattemptedOnly || typeof progress[q.id] !== "boolean"));
 }
 
 // Fisher-Yates on a copy so the published bank remains immutable.
