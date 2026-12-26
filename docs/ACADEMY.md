@@ -34,3 +34,26 @@ api/chat.js, scripts/fetch-updates.js, scripts/validate-role-data.js and
 ServicePrincipalsRoute.jsx; these are unchanged. Local Chromium launch was
 blocked by the execution environment's socket restriction, so hosted
 desktop/mobile smoke tests and Vercel preview are required before merge.
+
+## Phase 2 — interactive SC-300 study (December 25, 2026)
+
+Week labels and topic titles now link to their corresponding study sections;
+each week has its own objectives, scenario link and domain-specific practice link.
+The practice center at /academy/sc-300/practice includes 100 independently
+written questions (25 per domain), shuffled questions and answers, selectable
+session lengths, immediate explanations and Microsoft Learn references, and
+flashcards. Equal question counts are for study balance, not the official exam
+weighting. This is not an official practice assessment or coverage guarantee.
+
+The latest graded outcome per question is saved in browser localStorage only,
+with a missed-question filter and explicit reset. Flashcards do not change quiz
+scores. No account, database, tracking API, tenant access or payment is added.
+Progress does not sync across devices; storage loss removes it. Questions are
+fictional and original, not exam dumps. Update references and answer explanations
+when official Microsoft guidance changes.
+
+Validation: 98 regression tests, role catalog validation, role-drift lint,
+changed JavaScript/JSX lint, production build and local Chromium checks at
+1440, 1100 and 390 pixels passed. Browser coverage includes week links, quiz
+grading, explanations, reload persistence, missed-only flashcards, reset and
+layout. Hosted CI and authenticated Vercel preview remain review gates.

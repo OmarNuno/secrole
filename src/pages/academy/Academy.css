@@ -52,3 +52,41 @@
 .academy-wrap a:focus-visible { outline: 3px solid var(--entra); outline-offset: 3px; }
 @media(max-width: 800px) { .academy-track-grid, .academy-domain-grid { grid-template-columns: 1fr; } .academy-domain-nav { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 @media(max-width: 480px) { .academy-wrap { padding: 20px 16px 40px; } .academy-card, .academy-panel { padding: 18px; } .academy-actions > a { width: 100%; } .academy-plan li { grid-template-columns: 1fr; gap: 4px; } }
+
+/* Phase 2: accessible practice controls and real week navigation. */
+.academy-plan-title { color: var(--entra); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.academy-plan li .academy-actions { margin-top: 10px; }
+.academy-plan li .academy-secondary { font-size: .82rem; padding: 8px 12px; }
+.academy-practice { max-width: 960px; }
+.academy-practice-heading { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.academy-practice-heading h2 { margin: 0; }
+.academy-practice-form { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 12px; }
+.academy-practice-form label { display: flex; flex-direction: column; gap: 6px; font-weight: 650; font-size: .88rem; min-width: 0; }
+.academy-practice-form select { width: 100%; min-height: 44px; border: 1px solid var(--border-strong); border-radius: 8px; padding: 8px; background: var(--bg); color: var(--text); font: inherit; }
+.academy-check { display: flex; gap: 10px; align-items: center; margin: 20px 0; font-size: .9rem; }
+.academy-practice input { accent-color: var(--entra); }
+.academy-practice button { cursor: pointer; font-family: inherit; }
+.academy-practice button:disabled { opacity: .55; cursor: not-allowed; }
+.academy-practice button:focus-visible,.academy-practice select:focus-visible,.academy-practice input:focus-visible { outline: 3px solid var(--entra); outline-offset: 3px; }
+.academy-practice progress { display: block; width: 100%; height: 10px; accent-color: var(--entra); }
+.academy-progress-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px; }
+.academy-progress-stats div { background: var(--bg-subtle); border-radius: 8px; padding: 14px; }
+.academy-progress-stats strong, .academy-progress-stats span { display: block; }
+.academy-progress-stats strong { font-size: 1.5rem; color: var(--entra); }
+.academy-progress-stats span, .academy-progress-grid small { font-size: .82rem; color: var(--text-muted); }
+.academy-progress-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+.academy-progress-grid span { font-size: .9rem; font-weight: 650; }
+.academy-progress-grid progress { margin: 8px 0 4px; }
+.academy-question h2 { margin: 14px 0; font-size: clamp(1.15rem,3vw,1.5rem); }
+.academy-options { border: 0; padding: 0; margin: 0 0 18px; min-width: 0; }
+.academy-options legend { margin-bottom: 10px; color: var(--text-muted); font-size: .9rem; }
+.academy-option { display: flex; gap: 10px; align-items: flex-start; padding: 14px; margin-bottom: 8px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 9px; cursor: pointer; }
+.academy-option input { flex-shrink: 0; margin-top: 4px; }
+.academy-option:has(input:checked) { border-color: var(--entra); }
+.academy-option.correct { border-color: var(--low); background: var(--low-bg); }
+.academy-option.incorrect { border-color: var(--critical); background: var(--critical-bg); }
+.academy-feedback { margin: 16px 0; }
+.academy-feedback a { color: var(--entra); text-decoration: underline; overflow-wrap: anywhere; }
+.academy-result { font-size: 2rem; color: var(--entra); font-weight: 700; }
+.academy-back { margin-left: 10px; }
+@media(max-width: 700px) { .academy-practice-form, .academy-progress-grid { grid-template-columns: 1fr; } .academy-back { margin: 10px 0 0; } }
