@@ -16,9 +16,9 @@ pre-renders the Academy pages so the full roadmap is visible without JavaScript.
 No Microsoft affiliation or pass guarantee is implied. Practice scenarios are
 original and fictional, not actual exam questions.
 
-Planned phases: reviewed original question bank, flashcards and practice
-assessments, optional local progress tracking, additional certifications
-(SC-900 and SC-100), then evaluate accounts and optional paid features.
+The [product roadmap](ROADMAP.md) tracks subsequent phases, including the
+interactive practice center (phase 2, shipped), timed mock exams and the
+planned hands-on Entra lab series, followed by additional certifications.
 No login, payment, database, live tenant access or automatic publishing is
 introduced in phase 1. Update official objectives, review date and content
 together when Microsoft changes the outline.
