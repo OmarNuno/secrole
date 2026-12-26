@@ -24,6 +24,7 @@ Live site: [secrole.com](https://www.secrole.com)
 | `/updates` | Entra and Purview update feed |
 | `/academy` | SecRole Academy certification hub |
 | `/academy/sc-300` | SC-300 exam study roadmap and practical scenarios |
+| `/academy/sc-300/practice` | 100 original questions, quizzes, flashcards and local progress |
 
 ## Technology
 

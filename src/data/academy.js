@@ -68,6 +68,12 @@ export const academyPages = [
     description: "Plan your SC-300 preparation across four exam domains with a practical four-week study plan, identity scenarios and official Microsoft resources.",
     lastModified: sc300.reviewed, changeFrequency: "monthly", priority: 0.9,
   },
+  {
+    id: "academy-sc300-practice", parentId: "academy-sc300", path: "/academy/sc-300/practice", status: "published", kind: "academy-practice",
+    title: "SC-300 Practice Center – 100 Original Identity Questions",
+    description: "Practice 100 original SC-300 identity questions and flashcards across four exam domains, with explanations, Microsoft Learn links and private browser progress.",
+    lastModified: sc300.reviewed, changeFrequency: "monthly", priority: 0.9,
+  },
 ];
 
 export function academySchema(page) {
