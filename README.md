@@ -22,6 +22,8 @@ Live site: [secrole.com](https://www.secrole.com)
 | `/advisor` | AI role advisor |
 | `/service-principals` | Application object and service principal reference |
 | `/updates` | Entra and Purview update feed |
+| `/academy` | SecRole Academy certification hub |
+| `/academy/sc-300` | SC-300 exam study roadmap and practical scenarios |
 
 ## Technology
 

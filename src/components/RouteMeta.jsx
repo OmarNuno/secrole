@@ -18,7 +18,7 @@ export default function RouteMeta() {
   const { pathname } = useLocation();
   const page = publishedPages.find((item) => item.path === normalizePath(pathname));
 
-  if (!page || ["knowledge-index", "knowledge-hub", "knowledge-guide", "announcement-index", "announcement-article"].includes(page.kind)) {
+  if (!page || ["knowledge-index", "knowledge-hub", "knowledge-guide", "announcement-index", "announcement-article", "academy-index", "academy-guide"].includes(page.kind)) {
     return null;
   }
 

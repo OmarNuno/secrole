@@ -35,7 +35,7 @@ const TRACKS = [
   },
 ];
 
-const TOOL_IDS = ["role-library", "role-overlap-analyzer", "ai-role-advisor", "updates"];
+const TOOL_IDS = ["role-library", "role-overlap-analyzer", "ai-role-advisor", "updates", "academy"];
 
 function normalizedSearchText(item) {
   return [
@@ -91,6 +91,7 @@ function ToolCard({ item }) {
     "role-overlap-analyzer": "Compare access",
     "ai-role-advisor": "Investigate a requirement",
     updates: "Track changes",
+    academy: "Study for certification",
   };
 
   return (
