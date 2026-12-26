@@ -63,6 +63,10 @@ Published and planned pages are registered in `src/data/sitePages.js`. Planned r
 
 Knowledge content follows a hub-and-spoke model: a complete hub answers the core question, while dedicated child guides expand procedures, decision trees, screenshots, and reusable scripts. See [`docs/KNOWLEDGE_ARCHITECTURE.md`](docs/KNOWLEDGE_ARCHITECTURE.md).
 
+## Product roadmap
+
+See [the SecRole roadmap](docs/ROADMAP.md) for Academy milestones, the hands-on Entra lab series, cost and security planning, and other program tracks. New public content follows the [SEO and AI discoverability definition of done](AGENTS.md).
+
 ## Source policy
 
 Platform facts and API behavior should be grounded in primary Microsoft documentation. SecRole content should clearly distinguish:
