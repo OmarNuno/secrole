@@ -12,6 +12,7 @@ export function PracticeContent({ controls = null }) {
       h("span", { className: "academy-chip" }, "SC-300 · Practice center"),
       h("h1", null, "SC-300 practice center"),
       h("p", null, sc300Questions.length + " original questions across the four exam domains. Practice at your own pace, explore answer explanations and review the Microsoft sources."),
+      h("div", { className: "academy-actions" }, h("a", { href: "/academy/sc-300/mock-exam", className: "academy-secondary" }, "Timed mock exams & study readiness →")),
       h("p", { className: "academy-note" }, "Independent study material, not real Microsoft exam questions or an official exam simulator. No pass guarantee.")),
     controls || h("section", { className: "academy-panel" },
       h("h2", null, "Choose your study domain"),

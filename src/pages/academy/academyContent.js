@@ -24,7 +24,8 @@ export function AcademyIndexContent() {
           h("p", { className: "academy-card-title" }, sc300.credential),
           h("p", null, "Four exam domains, a four-week plan, 100 original practice questions, flashcards and practical SecRole references."),
           link("/academy/sc-300", "Start learning →", "academy-primary"),
-          link("/academy/sc-300/practice", "Practice questions", "academy-secondary")),
+          link("/academy/sc-300/practice", "Practice questions", "academy-secondary"),
+          link("/academy/sc-300/mock-exam", "Timed mock exams", "academy-secondary")),
         ...[
           ["SC-900", "Security, Compliance, and Identity Fundamentals", "Foundational understanding of Microsoft security and identity."],
           ["SC-100", "Cybersecurity Architect Expert", "Security architecture, Zero Trust and solution design."],
@@ -37,7 +38,7 @@ export function AcademyIndexContent() {
       h("div", { className: "academy-actions" },
         link("/knowledge", "SecRole knowledge library", "academy-secondary"),
         link("/", "Explore Entra roles", "academy-secondary"))),
-    h("footer", null, note(), h("p", { className: "academy-note" }, "Last reviewed: December 25, 2026.")));
+    h("footer", null, note(), h("p", { className: "academy-note" }, "Last reviewed: December 26, 2026.")));
 }
 
 export function Sc300Content() {
@@ -51,8 +52,9 @@ export function Sc300Content() {
       h("div", { className: "academy-actions" },
         link("#study-plan", "Start the four-week plan ↓", "academy-primary"),
         link("/academy/sc-300/practice", "Practice center", "academy-secondary"),
+        link("/academy/sc-300/mock-exam", "Timed mock exams", "academy-secondary"),
         link(sc300.studyGuideUrl, "Official exam outline", "academy-secondary")),
-      h("p", { className: "academy-note" }, "English outline effective October 28, 2026 · Last reviewed December 25, 2026")),
+      h("p", { className: "academy-note" }, "English outline effective October 28, 2026 · Last reviewed December 26, 2026")),
     h("section", { className: "academy-panel" },
       h("h2", null, "Before you start"),
       h("p", null, "Be comfortable with Entra ID, Azure, Microsoft 365 and AD DS basics. Familiarity with PowerShell and KQL will help with investigation and reporting. Start with the official learning materials if any of these are new."),

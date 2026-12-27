@@ -60,19 +60,26 @@ export const academyPages = [
     id: "academy", path: "/academy", status: "published", kind: "academy-index",
     title: "SecRole Academy – Identity Certification Study Paths",
     description: "Prepare for Microsoft identity and access certifications through practical scenarios, official study objectives and SecRole's identity resources.",
-    lastModified: sc300.reviewed, changeFrequency: "monthly", priority: 0.85,
+    lastModified: "2026-12-26", changeFrequency: "monthly", priority: 0.85,
   },
   {
     id: "academy-sc300", parentId: "academy", path: "/academy/sc-300", status: "published", kind: "academy-guide",
     title: "SC-300 Study Roadmap – Microsoft Identity and Access Administrator",
     description: "Plan your SC-300 preparation across four exam domains with a practical four-week study plan, identity scenarios and official Microsoft resources.",
-    lastModified: sc300.reviewed, changeFrequency: "monthly", priority: 0.9,
+    lastModified: "2026-12-26", changeFrequency: "monthly", priority: 0.9,
   },
   {
     id: "academy-sc300-practice", parentId: "academy-sc300", path: "/academy/sc-300/practice", status: "published", kind: "academy-practice",
     title: "SC-300 Practice Center – 100 Original Identity Questions",
     description: "Practice 100 original SC-300 identity questions and flashcards across four exam domains, with explanations, Microsoft Learn links and private browser progress.",
-    lastModified: sc300.reviewed, changeFrequency: "monthly", priority: 0.9,
+    lastModified: "2026-12-26", changeFrequency: "monthly", priority: 0.9,
+  },
+  {
+    id: "academy-sc300-mock", parentId: "academy-sc300", path: "/academy/sc-300/mock-exam", status: "published", kind: "academy-mock",
+    title: "Free SC-300 Practice Exams – Timed Mock Tests and Study Readiness",
+    description: "Take free timed SC-300 mock exams with 20 or 40 original practice questions, exam-domain results, answer explanations and a private study readiness dashboard.",
+    searchIntent: "Free timed SC-300 practice exam and domain-specific study readiness",
+    lastModified: "2026-12-26", changeFrequency: "monthly", priority: 0.9,
   },
 ];
 

@@ -1,6 +1,6 @@
 # SecRole product roadmap
 
-Last updated: 2026-12-25 (America/Los_Angeles). This is the internal planning source of truth, not a public launch commitment. Status changes require evidence; planned URLs must not enter the sitemap until their content is complete.
+Last updated: 2026-12-26 (America/Los_Angeles). This is the internal planning source of truth, not a public launch commitment. Status changes require evidence; planned URLs must not enter the sitemap until their content is complete.
 
 ## Product direction
 
@@ -12,7 +12,7 @@ Build an independent identity governance, security intelligence and learning pla
 | --- | --- | --- |
 | 1 | Shipped (PR #34) | SC-300 roadmap and certification hub |
 | 2 | Shipped (PR #35) | Weekly links, 100 original questions, quizzes, flashcards, local progress |
-| 3 | Planned | Timed representative mock exams, missed/unattempted practice, personalized recommendations, readiness dashboard with transparent limitations; consider daily challenges and streaks |
+| 3 | Implemented in review branch; validation pending | Timed representative mock exams, missed/unattempted practice, personalized recommendations, readiness dashboard with transparent limitations; daily challenges and streaks remain future |
 | Labs foundation | Planned, approved direction | Isolated Entra workforce tenant, fictional organization and documented setup; obtain Omar's approval before paid subscriptions or administrative changes |
 | Hands-on labs | Planned | Numbered reproducible tutorials with real, redacted lab screenshots and evidence, appropriate licensing and SC-300 mapping |
 | Expansion | Planned | SC-900 and SC-100 once SC-300 learning experience is stable; evaluate optional account sync, accessibility and clean monetization separately |

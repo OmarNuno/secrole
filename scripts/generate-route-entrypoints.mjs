@@ -5,6 +5,7 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { academySchema } from "../src/data/academy.js";
 import { PracticeContent } from "../src/pages/academy/practiceContent.js";
+import { MockContent } from "../src/pages/academy/mockContent.js";
 import { AcademyIndexContent, Sc300Content } from "../src/pages/academy/academyContent.js";
 import { announcementSchema } from "../src/data/announcements.js";
 import { AnnouncementIndexContent, AnnouncementArticleContent } from "../src/pages/announcementContent.js";
@@ -61,7 +62,7 @@ function buildPageSchema(page, canonicalUrl) {
 function buildRouteHtml(template, page) {
   const fullTitle = page.title.includes(SITE_NAME) ? page.title : `${page.title} | ${SITE_NAME}`;
   const canonicalUrl = `${SITE_URL}${page.path}`;
-  const openGraphType = ["knowledge-index", "announcement-index", "academy-index", "academy-guide", "academy-practice"].includes(page.kind) ? "website" : "article";
+  const openGraphType = ["knowledge-index", "announcement-index", "academy-index", "academy-guide", "academy-practice", "academy-mock"].includes(page.kind) ? "website" : "article";
   let html = template;
 
   html = replaceRequired(html, /<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(fullTitle)}</title>`, "title");
@@ -81,7 +82,7 @@ function buildRouteHtml(template, page) {
   );
 
   if (page.kind.startsWith("academy-")) {
-    const content = createElement(page.kind === "academy-index" ? AcademyIndexContent : page.kind === "academy-practice" ? PracticeContent : Sc300Content);
+    const content = createElement(page.kind === "academy-index" ? AcademyIndexContent : page.kind === "academy-practice" ? PracticeContent : page.kind === "academy-mock" ? MockContent : Sc300Content);
     const body = renderToStaticMarkup(createElement("main", null, content));
     html = replaceRequired(html, /<div id="root"><\/div>/, () => `<div id="root">${body}</div>`, "root");
   }
@@ -94,7 +95,7 @@ function buildRouteHtml(template, page) {
 }
 
 const template = await readFile(path.join(DIST_DIR, "index.html"), "utf8");
-const knowledgeKinds = new Set(["knowledge-index", "knowledge-hub", "knowledge-guide", "announcement-index", "announcement-article", "academy-index", "academy-guide", "academy-practice"]);
+const knowledgeKinds = new Set(["knowledge-index", "knowledge-hub", "knowledge-guide", "announcement-index", "announcement-article", "academy-index", "academy-guide", "academy-practice", "academy-mock"]);
 const routePages = publishedPages.filter((page) => knowledgeKinds.has(page.kind));
 
 for (const page of routePages) {

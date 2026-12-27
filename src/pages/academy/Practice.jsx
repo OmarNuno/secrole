@@ -18,7 +18,8 @@ export default function Practice() {
   const [domain, setDomain] = useState(initialDomain);
   const [mode, setMode] = useState("quiz");
   const [size, setSize] = useState("10");
-  const [missed, setMissed] = useState(false);
+  const [missed, setMissed] = useState(new URLSearchParams(search).get("filter") === "missed");
+  const [unattempted, setUnattempted] = useState(new URLSearchParams(search).get("filter") === "unattempted");
   const [saved, setSaved] = useState(loadProgress);
   const [session, setSession] = useState([]);
   const [index, setIndex] = useState(0);
@@ -30,7 +31,7 @@ export default function Practice() {
   const headingRef = useRef(null);
 
   const summary = progressSummary(saved.progress);
-  const pool = questionsFor(domain, saved.progress, missed);
+  const pool = questionsFor(domain, saved.progress, missed, unattempted);
   const question = session[index];
 
   useEffect(() => {
@@ -92,8 +93,9 @@ export default function Practice() {
           </select>
         </label>
       </div>
-      <label className="academy-check"><input type="checkbox" checked={missed} onChange={e => setMissed(e.target.checked)} /> Review previously missed questions only</label>
-      {pool.length === 0 && <p role="status">No missed questions in this selection. Uncheck the filter to study the full set.</p>}
+      <label className="academy-check"><input type="checkbox" checked={missed} onChange={e => { setMissed(e.target.checked); if (e.target.checked) setUnattempted(false); }} /> Review previously missed questions only</label>
+      <label className="academy-check"><input type="checkbox" checked={unattempted} onChange={e => { setUnattempted(e.target.checked); if (e.target.checked) setMissed(false); }} /> Practice unanswered questions only</label>
+      {pool.length === 0 && <p role="status">No questions in this selection. Uncheck the filter to study the full set.</p>}
       <button className="academy-primary" disabled={!pool.length} onClick={start}>{mode === "quiz" ? "Start practice" : "Start flashcards"}</button>
     </section>
   );

@@ -90,3 +90,23 @@
 .academy-result { font-size: 2rem; color: var(--entra); font-weight: 700; }
 .academy-back { margin-left: 10px; }
 @media(max-width: 700px) { .academy-practice-form, .academy-progress-grid { grid-template-columns: 1fr; } .academy-back { margin: 10px 0 0; } }
+
+/* Phase 3: timed assessment and study dashboard. */
+.academy-mock-choices,.academy-recommendations { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.academy-mock-table { overflow-x:auto; }
+.academy-mock-table table { width:100%; border-collapse:collapse; font-size:.9rem; }
+.academy-mock-table th,.academy-mock-table td { text-align:left; padding:9px; border-bottom:1px solid var(--border); }
+.academy-timer { font-size:1.4rem; color:var(--entra); font-variant-numeric:tabular-nums; }
+.academy-timer-low { color:var(--critical); }
+.academy-mock-nav-title { margin-top:20px; }
+.academy-mock-nav { display:grid; grid-template-columns:repeat(auto-fit,minmax(44px,1fr)); gap:6px; margin-top:10px; }
+.academy-mock-nav button { padding:5px; }
+.academy-mock-nav .answered { border-color:var(--entra); background:var(--entra-bg); }
+.academy-mock-nav .current { outline:2px solid var(--entra); outline-offset:1px; }
+.academy-mock-review { border-bottom:1px solid var(--border); padding:14px 0; }
+.academy-mock-review summary { cursor:pointer; line-height:1.5; font-weight:600; }
+.academy-mock-review a { overflow-wrap:anywhere; color:var(--entra); }
+.academy-recommendations progress { margin-top:12px; }
+.academy-recommendations .academy-actions { margin-top:8px; }
+.academy-history { padding-left:20px; line-height:1.7; }
+@media(max-width:700px) { .academy-mock-choices,.academy-recommendations { grid-template-columns:1fr; } }

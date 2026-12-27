@@ -10,6 +10,7 @@ import { Announcements, AnnouncementArticle, AnnouncementNotFound } from "./page
 import { announcements } from "./data/announcements.js";
 import { Academy, Sc300 } from "./pages/academy/Academy";
 import Practice from "./pages/academy/Practice";
+import MockExam from "./pages/academy/MockExam";
 import Knowledge from "./pages/Knowledge";
 import PostQuantum, { QuantumChallenge } from "./pages/PostQuantum";
 import "./pages/KnowledgeHubs.css";
@@ -52,6 +53,7 @@ export default function App() {
           <Route path="/academy" element={<Academy />} />
           <Route path="/academy/sc-300" element={<Sc300 />} />
           <Route path="/academy/sc-300/practice" element={<Practice />} />
+          <Route path="/academy/sc-300/mock-exam" element={<MockExam />} />
           <Route path="/knowledge" element={<Knowledge />} />
           <Route path="/post-quantum" element={<PostQuantum />} />
           <Route path="/post-quantum/understanding-the-threat" element={<QuantumChallenge />} />
