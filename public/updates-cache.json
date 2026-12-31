@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-30T13:16:58.170Z",
-  "fetchedAt": "2026-12-30T13:16:58.170Z",
+  "lastUpdated": "2026-12-31T13:35:41.210Z",
+  "fetchedAt": "2026-12-31T13:35:41.210Z",
   "updates": [
     {
       "id": "purview-dlp-cowork-sensitive-files",
-      "title": "Microsoft Purview: Data Loss Prevention – Protect Sensitive Files in Cowork Prompts and Web Search",
-      "summary": "Purview DLP policies for Microsoft Cowork now scan uploaded and referenced files for sensitive information types before they reach AI models, blocking processing when matches are found and excluding sensitive files from external web search. This extends DLP protection to AI-assisted workflows, ensuring compliance controls follow data into generative AI interactions.",
+      "title": "Microsoft Purview: DLP Protection for Sensitive Files in Cowork Prompts",
+      "summary": "Purview DLP policies now evaluate files uploaded or referenced in Cowork prompts for sensitive information, blocking processing before content reaches AI models and excluding sensitive files from web search. Admins can apply existing Copilot DLP policies to protect data across local uploads, OneDrive, SharePoint, and cloud attachments.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -14,8 +14,8 @@
     },
     {
       "id": "purview-dlp-cowork-grounding-restriction",
-      "title": "Microsoft Purview: Data Loss Prevention – Restrict Cowork Grounding on Pre-Classified Sensitive Content",
-      "summary": "Admins can now configure Purview DLP policies to prevent Microsoft Cowork from using pre-classified files and emails as grounding data for AI responses based on sensitive information types. This provides an additional layer of control over which organizational data AI models can reference, without affecting user access or search discoverability.",
+      "title": "Microsoft Purview: DLP Restrict Cowork Grounding on Classified Sensitive Content",
+      "summary": "Admins can now add sensitive information type conditions to Copilot & Cowork DLP policies to prevent Cowork from using classified sensitive data as grounding for responses. Pre-classified content is automatically excluded from processing without changing user access or discoverability.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -23,9 +23,9 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582559"
     },
     {
-      "id": "purview-dlp-rule-based-tagging-auto-resolution",
-      "title": "Microsoft Purview: Data Loss Prevention – Rule-Based Tagging and Auto-Resolution of Alerts",
-      "summary": "DLP admins can now define rules to automatically resolve low-priority alerts and tag alerts for routing based on predefined business criteria, reducing manual triage overhead. This automation helps security teams focus on genuine threats while keeping predictable, low-risk scenarios out of alert queues.",
+      "id": "purview-dlp-auto-resolution-tagging",
+      "title": "Microsoft Purview: DLP Alert Auto-Resolution and Rule-Based Tagging",
+      "summary": "Admins can define rules to automatically resolve predictable DLP alerts and apply tags for routing and categorization, reducing triage overhead for low-severity or trusted alerts. Rules apply continuously to new alerts without manual intervention.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -33,9 +33,9 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=568371"
     },
     {
-      "id": "purview-dlp-microsoft-cowork-expansion",
-      "title": "Microsoft Purview: Data Loss Prevention Expands to Microsoft Cowork",
-      "summary": "Purview DLP is extending to Microsoft Cowork, allowing admins to enforce unified policies across Microsoft 365 Copilot and Cowork that prevent use of labeled knowledge sources, block prompts with sensitive data, and restrict sensitive content from external web searches. This unifies data protection controls across AI and productivity workloads.",
+      "id": "purview-dlp-cowork-integration",
+      "title": "Microsoft Purview: Data Loss Prevention for Microsoft Cowork",
+      "summary": "Purview DLP is expanding to Cowork with single policy support across Microsoft 365 Copilot and Cowork, enabling admins to prevent use of labeled knowledge sources, block sensitive prompts, and restrict web search on sensitive AI interactions. This unifies data protection across AI features.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -43,19 +43,19 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583635"
     },
     {
-      "id": "purview-dlp-non-microsoft-apps",
-      "title": "Microsoft Purview: Data Loss Prevention Extends to Non-Microsoft Connected Apps",
-      "summary": "Purview DLP and auto-labeling capabilities are expanding to third-party platforms including Google Workspace, Box, Dropbox, Salesforce, ServiceNow, AWS, and Cisco Webex, with varying condition and application support per platform. This allows organizations to extend compliance controls beyond the Microsoft ecosystem.",
+      "id": "purview-dlp-third-party-apps",
+      "title": "Microsoft Purview: DLP and Auto-Labeling for Non-Microsoft Connected Apps",
+      "summary": "Purview DLP and auto-labeling capabilities are expanding to Google Workspace, Box, Dropbox, Salesforce, ServiceNow, AWS, and Cisco Webex, allowing admins to enforce consistent data protection policies across hybrid cloud environments. Support conditions and applications vary by platform.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
-      "importance": "medium",
+      "importance": "high",
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575286"
     },
     {
-      "id": "purview-permissions-audit-log-improvements",
+      "id": "purview-permissions-audit-log",
       "title": "Microsoft Purview: Permissions Audit Log Improvements",
-      "summary": "Purview portal now provides enhanced audit logs with clearer visibility into role and scoped-role access decisions when users access the portal. This improvement helps administrators troubleshoot access issues and monitor authorization outcomes more effectively.",
+      "summary": "Enhanced audit logs now provide better visibility into role and scoped-role access decisions in the Purview portal, helping admins troubleshoot access issues and monitor authorization outcomes. This improves compliance tracking and security monitoring.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -63,9 +63,9 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=573447"
     },
     {
-      "id": "purview-improved-built-in-classifiers",
+      "id": "purview-classifiers-improvement",
       "title": "Microsoft Purview: Improved Built-In Classifiers",
-      "summary": "Microsoft is enhancing its built-in classifiers to identify sensitive data with greater precision and reliability in an ongoing effort. More accurate classification helps reduce false positives and improves the effectiveness of DLP and labeling policies.",
+      "summary": "Microsoft is enhancing built-in classifiers to identify sensitive data with greater precision and reliability on an ongoing basis. This improves DLP and information protection accuracy across classification policies.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -73,9 +73,9 @@
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579195"
     },
     {
-      "id": "endpoint-dlp-file-extension-curation",
-      "title": "Endpoint Data Loss Prevention – Pre-Curated File Extension List",
-      "summary": "Endpoint DLP now provides a curated dropdown list of supported file extensions instead of free-form text entry, preventing unsupported extensions from being inadvertently configured in policies. This reduces protection gaps and processing overhead by ensuring only scannable, supported file types are included in policies.",
+      "id": "endpoint-dlp-file-extensions",
+      "title": "Endpoint DLP: Pre-Curated File Extension List for Policies",
+      "summary": "Endpoint DLP now provides a pre-curated list of supported file extensions for policy conditions, replacing free-form text entry to prevent use of unsupported extensions. This improves policy reliability and reduces unnecessary endpoint processing overhead.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
@@ -84,8 +84,8 @@
     },
     {
       "id": "endpoint-dlp-jit-audit-scoping",
-      "title": "Microsoft Purview: Endpoint DLP – Scope Just-In-Time Audit to Specific Users or Groups",
-      "summary": "Admins can now include or exclude specific users or user groups from Just-In-Time (JIT) Audit in Endpoint DLP, ensuring audit generation is targeted only to relevant users. This provides finer-grained control over audit scope and reduces unnecessary audit logs.",
+      "title": "Endpoint DLP: JIT Audit Scoping by User or Group",
+      "summary": "Admins can now scope Just-In-Time (JIT) Audit in Endpoint DLP to specific users or user groups, controlling which populations generate audit events. This allows targeted auditing and reduces log volume for large deployments.",
       "category": "Feature Update",
       "source": "Microsoft 365 Roadmap",
       "date": "December 2026",
