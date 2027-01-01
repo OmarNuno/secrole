@@ -1,6 +1,6 @@
 # SecRole product roadmap
 
-Last updated: 2026-12-26 (America/Los_Angeles). This is the internal planning source of truth, not a public launch commitment. Status changes require evidence; planned URLs must not enter the sitemap until their content is complete.
+Last updated: 2026-12-31 (America/Los_Angeles). This is the internal planning source of truth, not a public launch commitment. Status changes require evidence; planned URLs must not enter the sitemap until their content is complete.
 
 ## Product direction
 
@@ -60,6 +60,19 @@ Each lab includes purpose, prerequisite configuration, licensing and permissions
 Proposed stable public routes are `/academy/labs`, `/academy/labs/create-entra-tenant` and `/academy/labs/add-custom-domain`, followed by task-specific slugs when ready. Keep them internal/planned until fully reviewed and tested.
 
 A lab can seed a ShellWePlay read-only companion report, an IT Backroom discussion, an original video walkthrough and an X post. Keep these as separate project deliverables; no cross-repository changes or automatic publishing are authorized by this roadmap.
+
+### Interactive Entra lab exercises — planned, approved direction (2026-12-31)
+
+Complement the real-tenant walkthroughs with guided, browser-based exercises that learners can actually perform. Static screenshots and documentation remain useful reference material, but should not be the only way to learn a task.
+
+- Begin with a clearly labeled simulated sandbox using fictional identities and locally resettable data. Use an original SecRole interface with realistic concepts, not a pixel-for-pixel reproduction of Microsoft Entra. No live tenant credentials, API calls, or administrative permissions are required for the simulated track.
+- Provide a short objective, scenario, interactive steps, meaningful feedback, hints, and a completion check. Let learners retry or reset without affecting a real tenant. Distinguish simulated outcomes from actual Microsoft behavior and link to official documentation and the corresponding verified real-tenant lab.
+- Suggested first pilot: create a fictional user, add the user to a security group, then identify or assign the appropriate least-privileged role in the simulation. Later candidates: application registration versus service principal, authentication methods, scoped Conditional Access, and PIM workflows; model licensing and scope limits accurately.
+- Pair interactive practice with real, sanitized screenshots and optional short video walkthroughs. Reuse the same research for SecRole in 180 Seconds, The Identity Room, The IT Backroom and X posts where appropriate; keep media deliverables and approvals separate.
+- Evaluate the simplest reusable implementation first. A future isolated live-tenant track may validate real behavior, but is a separate gated phase requiring the existing tenant, licensing, security and explicit administrative approval requirements above.
+- Pilot acceptance: mobile and desktop usability, keyboard accessibility, no live Microsoft requests or sensitive data, accurate task-state validation, working reset/retry, clear simulated-versus-real labeling, and mapping to SC-300 objectives. Keep the experience concise and practical.
+
+Status: roadmap only. No implementation, tenant provisioning, paid service, public route or automated publishing is approved by this note.
 
 ## Permanent SEO and AI discoverability
 
