@@ -4,10 +4,48 @@ export const announcementIndex = {
   id: "announcements", path: "/announcements", kind: "announcement-index",
   status: "published", title: "Microsoft Security & Identity Announcements",
   description: "Understand major Microsoft security, identity and AI releases, their enterprise impact, availability and practical governance considerations.",
-  lastModified: "2026-12-24", priority: 0.9, changeFrequency: "weekly",
+  lastModified: "2027-01-01", priority: 0.9, changeFrequency: "weekly",
 };
 
 const articles = [
+  {
+    "slug": "microsoft-mdash-mai-cyber-2-flash",
+    "title": "Microsoft MDASH adds MAI Cyber 2 Flash: lower-cost agentic code security",
+    "category": "AI security",
+    "availability": "Restricted preview; select regions",
+    "announced": "2026-12-31",
+    "published": "2027-01-01",
+    "lastModified": "2027-01-01",
+    "description": "Microsoft expands its MDASH code security preview with MAI Cyber 2 Flash, offering lower model inference costs and new governance considerations for security teams.",
+    "what": "On December 31, 2026, Microsoft announced that its cybersecurity-specialized MAI Cyber 2 Flash model was available within Codename MDASH, an agentic code scanner in Defender. Existing preview customers using the MAI profile receive an automatic model upgrade in supported regions. The model is not a general-purpose downloadable security assistant.",
+    "why": "Microsoft reports that the model identified 85.14% of known vulnerabilities in its internal MDASH evaluation, versus 90.70% for GPT-6 Cyber, while costing roughly 11% as much for inference. These are vendor benchmarks, not independent evidence or total scan costs. Cheaper inference could make more frequent application security reviews feasible, but coverage and accuracy still need validation.",
+    "access": "The upgrade initially covers Japan East, France Central and West US. MDASH remains a restricted preview requiring an eligible Defender XDR plan, Microsoft approval and a connected Foundry resource. Eligible customers receive a 50% discount on applicable model inference charges through May 31, 2027. More regions are planned for January; Perception integration is targeted for Q1 2027, not available today. Confirm data residency and deployment requirements before onboarding.",
+    "perspective": "SecRole recommends separating the authority to initiate scans, review results and approve code changes. Defender provides distinct scan and findings permissions; a lower-cost model does not justify wider repository access. Assign accountable owners, use narrowly scoped credentials and require independent review of proposed fixes. Track actual cost per confirmed finding rather than token price alone.",
+    "test": "In an approved non-production environment, compare scans of a disposable repository containing synthetic test fixtures. Confirm preview eligibility, budget and repository permissions first. Start with a small authorized scope, inspect evidence and false positives, then compare cost and results with your existing scanner. Do not connect production repositories or enable automatic remediation for this evaluation.",
+    "sources": [
+      {
+        "label": "Microsoft Security Blog: MAI Cyber 2 Flash availability",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/"
+      },
+      {
+        "label": "Microsoft Learn: MDASH overview and licensing",
+        "url": "https://learn.microsoft.com/en-us/security-exposure-management/ai-code-security-overview"
+      },
+      {
+        "label": "Microsoft Learn: MDASH onboarding and permissions",
+        "url": "https://learn.microsoft.com/en-us/security-exposure-management/ai-code-security-onboarding"
+      },
+      {
+        "label": "Microsoft Learn: Foundry integration",
+        "url": "https://learn.microsoft.com/en-us/security-exposure-management/mdash-foundry-integration"
+      }
+    ],
+    "related": [
+      "/announcements/microsoft-perception-agentic-security",
+      "/service-principals/security-review",
+      "/role-governance/custom-roles-and-scope"
+    ]
+  },
   {
     "slug": "microsoft-defender-sochealth-automation-monitoring",
     "title": "Microsoft Defender SOCHealth: monitoring security automation and agent actions",
