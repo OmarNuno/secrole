@@ -4,10 +4,44 @@ export const announcementIndex = {
   id: "announcements", path: "/announcements", kind: "announcement-index",
   status: "published", title: "Microsoft Security & Identity Announcements",
   description: "Understand major Microsoft security, identity and AI releases, their enterprise impact, availability and practical governance considerations.",
-  lastModified: "2026-12-24", priority: 0.9, changeFrequency: "weekly",
+  lastModified: "2026-12-31", priority: 0.9, changeFrequency: "weekly",
 };
 
 const articles = [
+  {
+    "slug": "microsoft-perception-vulnerability-shielding-nodejs",
+    "title": "Microsoft Perception: vulnerability shielding for Node.js exposure",
+    "category": "Security operations",
+    "availability": "Public preview; eligible Perception customers",
+    "announced": "2026-12-30",
+    "published": "2026-12-31",
+    "lastModified": "2026-12-31",
+    "description": "Microsoft announces December 31 preview coverage for a critical Node.js vulnerability, using the Risk Reduction Agent to propose temporary, approval-controlled protections on eligible Windows Server devices.",
+    "what": "On December 30, Microsoft announced that vulnerability shielding for CVE-2026-143945, a Node.js vulnerability, would become available starting December 31. This expands a previously documented preview scenario, rather than launching the Risk Reduction Agent itself. The agent evaluates device and workload telemetry to propose temporary restrictions while administrators prepare a permanent fix. Depending on the exposure, it can recommend network restrictions or limits on child-process creation. Enforcement requires approval.",
+    "why": "Enterprise patching often requires application testing, owner coordination and a maintenance window. Temporary protections may reduce exposure during that interval without taking an entire workload offline. They do not eliminate the underlying vulnerability, and existing business traffic can still be affected.",
+    "access": "Microsoft describes routine-time shielding as public preview at no additional feature charge for Perception customers. Access to Perception, the configured Risk Reduction Agent and eligible Defender for Endpoint-onboarded Windows Server devices is required; the preview caps shielding at 100 devices per tenant. Device telemetry and scenario eligibility determine coverage. Security Reader is required to run sessions; Security Administrator sets up the agent and Defender unified RBAC Approve hard actions permission is needed for approval. Tenant activation of the new scenario has not been independently verified.",
+    "perspective": "SecRole recommends treating shielding as a time-limited compensating control with a named application owner, documented approval, validation and an explicit patch deadline. Review the agent identity's assigned permissions and device scope. Track excluded devices separately; a successful plan does not demonstrate complete coverage.",
+    "test": "In an eligible non-production tenant, select an already detected eligible exposure under Perception > Playbooks > Reduce exposure risk. Review the proposed controls, excluded devices, permissions and potential service impact before any approval. If authorized, use only a disposable server to validate connectivity and rollback. Patch promptly and verify the temporary controls are removed. Do not introduce a vulnerability or attempt exploitation just to test this workflow.",
+    "sources": [
+      {
+        "label": "Microsoft Security Blog: December 30 threat intelligence and shielding availability",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/"
+      },
+      {
+        "label": "Microsoft Learn: Routine-time vulnerability shielding (preview)",
+        "url": "https://learn.microsoft.com/en-us/security/agentic-security/routine-time-vulnerability-shielding"
+      },
+      {
+        "label": "Microsoft Learn: Risk Reduction Agent permissions and prerequisites",
+        "url": "https://learn.microsoft.com/security/agentic-security/risk-reduction-agent"
+      }
+    ],
+    "related": [
+      "/announcements/microsoft-perception-agentic-security",
+      "/announcements/microsoft-defender-sochealth-automation-monitoring",
+      "/role-governance/custom-roles-and-scope"
+    ]
+  },
   {
     "slug": "microsoft-defender-sochealth-automation-monitoring",
     "title": "Microsoft Defender SOCHealth: monitoring security automation and agent actions",
